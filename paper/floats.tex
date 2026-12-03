@@ -1,0 +1,323 @@
+% Tables and figures, one to a page after the references, as in a Journal of Finance manuscript.
+\clearpage
+\begin{table}[p]
+\caption{Sample Description}\label{tab:sample}
+\begin{legend}
+This table describes the universe of Binance USDT-margined crypto perpetual futures by calendar year. At the close of each day, the universe holds the 100 contracts with the largest dollar volume over the trailing 30 days, or every contract with data when fewer than 100 have data. \textit{Days} is the number of days in the sample, \textit{Per day} the average number of contracts in the universe, and \textit{Distinct} the number of different contracts that enter it during the year. \textit{Total volume} is the average daily dollar volume of all universe contracts, in billions, \textit{Median volume} the median daily dollar volume of a universe contract-day, in millions, and \textit{Smallest} the median across days of the trailing 30-day average daily volume of the smallest contract in the universe, in millions. \textit{SD} is the standard deviation of daily log returns, in percent, and $\beta$ the median of the trailing 60-day slope of a contract's daily returns on those of the Bitcoin contract. The sample runs from \sampleStart{} to \sampleEnd{}.
+\end{legend}
+\centering\small
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Contracts} & \multicolumn{3}{c}{Dollar volume} & \multicolumn{2}{c}{Returns} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-7}\cmidrule(l){8-9}
+Year & Days & Per day & Distinct & Total & Median & Smallest & SD (\%) & $\beta$ \\
+\midrule
+\tabinput{tables/sample.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\begin{table}[p]
+\caption{Signal Datasets}\label{tab:datasets}
+\begin{legend}
+This table groups the \nColumns{} signal columns by the dataset they come from. \textit{Columns} is the number of columns tested, \textit{From} the first month with data for any universe contract, and \textit{Coverage} the average share of universe contract-days with a value. \textit{Tests} is the number of column-horizon pairs (six horizons per column). The last two columns count the tests with a Driscoll and Kraay (1998) $|t|$ above 1.96 in regression (\ref{eq:reg}) of the volatility-scaled forward return on the column's trailing z-score, without and with the controls of Section II.C; the count with controls leaves out the three columns of the mark and index price dataset that are the day's own return, which the controls absorb. Appendix Table~AI defines every column.
+\end{legend}
+\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & & & & & \multicolumn{2}{c}{$|t| > 1.96$} \\
+\cmidrule(l){6-7}
+Dataset & Columns & From & Coverage (\%) & Tests & No controls & Controls \\
+\midrule
+\tabinput{tables/datasets.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\begin{table}[p]
+\caption{Rejections by Bar Size and Horizon}\label{tab:horizons}
+\begin{legend}
+This table counts, for each bar size and horizon, the column tests of $b_h = 0$ in regression (\ref{eq:reg}) with the volatility-scaled forward return as the target. \textit{$|t| > 1.96$} counts tests with a Driscoll and Kraay (1998) $|t|$ above 1.96, out of \nColumns{} columns; \textit{Step-down} counts the tests that survive the bootstrap step-down procedure of Romano and Wolf (2005), applied to all horizons of a bar size together. \textit{Controls} adds the controls of Section II.C, and leaves out the three columns that are the bar's own return. \textit{BTC-hedged} uses the return net of the contract's Bitcoin beta, with controls. \textit{Largest $|t|$} is without controls. Intraday regressions have fixed effects for each contract and each bar of the day. The five-minute sample holds the daily top 30 contracts from December 2024 to November 2026; the hourly and daily samples hold the daily top 100 from June 2020 to November 2026.
+\end{legend}
+\centering\small
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{No controls} & \multicolumn{2}{c}{Controls} & BTC-hedged & Largest \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Bars & Horizon & $|t| > 1.96$ & Step-down & $|t| > 1.96$ & Step-down & step-down & $|t|$ \\
+\midrule
+\tabinput{tables/horizons.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\begin{table}[p]
+\caption{Multiple Testing on Intraday Bars}\label{tab:mtestintra}
+\begin{legend}
+This table applies the procedures of Section II.D to the families of tests on five-minute and hourly bars, without and with the controls of Section II.C. Each family holds every column at every horizon of its bar size. The bootstrap sums the scores of each day and resamples days with the stationary bootstrap (mean block length 20 days, \nBoot{} samples). Panel A uses the volatility-scaled forward return as the target, Panel B the return net of the contract's Bitcoin beta.
+\end{legend}
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Five-minute bars} & \multicolumn{2}{c}{Hourly bars} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+ & None & Controls & None & Controls \\
+\midrule
+\tabinput{tables/mtest_intraday.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\begin{table}[p]
+\caption{Five-Minute Bars: The Columns with the Largest $t$-Statistics}\label{tab:top5m}
+\begin{legend}
+This table reports the slope $b_h$ of regression (\ref{eq:reg}) on five-minute bars, at horizons of 5, 15 and 30 minutes and 1 and 2 hours, for the eight columns with the largest $|t|$ without controls, excluding the bar's own return. The target is the volatility-scaled forward return; the regression has fixed effects for each contract and each five-minute slot of the day. A column whose signal has a correlation above 0.95 with one already listed, such as the ask share of top-of-book quantity, is left out, and at most two columns are listed from each dataset. Panel B adds the controls of Section II.C. \textit{bp} is the five-minute return, in basis points, that a signal one standard deviation from its recent mean predicts for the median contract-bar (the slope times the median five-minute volatility of \sigmaBpFive{} basis points). Driscoll and Kraay (1998) $t$-statistics are in parentheses. The sample is the daily top 30 contracts from December 2024 to November 2026.
+\end{legend}
+\centering\small\renewcommand{\arraystretch}{0.9}\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Column & 5m & 15m & 30m & 1h & 2h & bp \\
+\midrule
+\tabinput{tables/top_5m.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\begin{table}[p]
+\caption{Hourly Bars: The Columns with the Largest $t$-Statistics}\label{tab:top1h}
+\begin{legend}
+This table reports the slope $b_h$ of regression (\ref{eq:reg}) on hourly bars, at horizons of 1, 2, 4, 8, 12 and 24 hours, for the eight columns with the largest $|t|$ without controls, excluding the bar's own return. The regression has fixed effects for each contract and each hour of the day. A column whose signal has a correlation above 0.95 with one already listed, such as the ask share of top-of-book quantity, is left out, and at most two columns are listed from each dataset. Panel B adds the controls of Section II.C. \textit{bp} is the one-hour return, in basis points, that a signal one standard deviation from its recent mean predicts for the median contract-hour (median hourly volatility of \sigmaBpHour{} basis points). Driscoll and Kraay (1998) $t$-statistics are in parentheses. The sample is the daily top 100 contracts from June 2020 to November 2026.
+\end{legend}
+\centering\small\renewcommand{\arraystretch}{0.9}\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Column & 1h & 2h & 4h & 8h & 12h & 24h & bp \\
+\midrule
+\tabinput{tables/top_1h.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\begin{table}[p]
+\caption{How Many Columns Predict Returns?}\label{tab:mtest}
+\begin{legend}
+This table counts rejections in the family of tests of $b_h = 0$ in regression (\ref{eq:reg}), one test for each column and horizon, without and with the controls of Section II.C. The target is the volatility-scaled forward return, the sign of the forward return, or the volatility-scaled forward return net of the contract's Bitcoin beta (BTC-hedged), and $t$-statistics use Driscoll and Kraay (1998) standard errors. The family with controls leaves out the three columns that are the day's own return, which the controls absorb. Holm controls the family-wise error rate; Benjamini and Hochberg, and Benjamini and Yekutieli, the false discovery rate (FDR). The bootstrap resamples days with the stationary bootstrap (mean block length of 20 days, \nBoot{} samples) and recomputes every $t$-statistic under the null; its critical value is the 95th percentile of the largest $|t|$ in the family, and the step-down procedure is that of Romano and Wolf (2005). The last two rows compare the number of tests with $|t| > 1.96$ with its bootstrap distribution under the null, which keeps the dependence among the tests. Panel B reports the counts by horizon for the volatility-scaled return; \textit{Null 95th} is the 95th percentile of the number of tests at that horizon with $|t| > 1.96$ in the bootstrap samples under the null, and BH is Benjamini and Hochberg.
+\end{legend}
+\centering\small
+\textit{Panel A. All horizons}\\[4pt]
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Volatility-scaled} & \multicolumn{2}{c}{Sign} & \multicolumn{2}{c}{BTC-hedged} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+ & None & Controls & None & Controls & None & Controls \\
+\midrule
+\tabinput{tables/mtest.tex}
+\bottomrule
+\end{tabular}
+
+\vspace{12pt}
+\textit{Panel B. By horizon}\\[4pt]
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{No controls} & \multicolumn{4}{c}{Controls} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Horizon (days) & $|t| > 1.96$ & Null 95th & BH & Step-down & $|t| > 1.96$ & Null 95th & BH & Step-down \\
+\midrule
+\tabinput{tables/mtest_h.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\begin{table}[p]
+\caption{The Same Contracts and Days at Every Bar Size}\label{tab:samesample}
+\begin{legend}
+This table repeats the tests of Table~\ref{tab:horizons} on hourly and daily bars for the contracts and days of the five-minute sample: on each day, the 30 contracts with the largest dollar volume over the trailing 30 days at the previous close, from December 2024 to November 2026. $|t| > 1.96$ counts the tests at each horizon, out of \nColumns{} columns, with a Driscoll and Kraay (1998) $|t|$ above 1.96 for the volatility-scaled forward return; \textit{Null 95th} is the 95th percentile of that count in the bootstrap samples under the null; \textit{Step-down} counts the tests that survive the step-down procedure of Romano and Wolf (2005), applied to all horizons of a bar size together. \textit{Controls} adds the controls of Section II.C and leaves out the three columns that are the bar's own return. \textit{Largest $|t|$} is without controls.
+\end{legend}
+\centering\small
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{No controls} & \multicolumn{2}{c}{Controls} & Largest \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}
+Bars & Horizon & $|t| > 1.96$ & Null 95th & Step-down & $|t| > 1.96$ & Step-down & $|t|$ \\
+\midrule
+\tabinput{tables/samesample.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\begin{table}[p]
+\caption{Average Correlations and Their Standard Errors}\label{tab:naive}
+\begin{legend}
+This table reports the ten columns with the largest mean information coefficient (equation (\ref{eq:ic})) in absolute value, each at the horizon where it is largest, with the sign of the forward return as the target, as in the grid published at aperiodic.io/research. \textit{Contracts} is the number of contracts with at least 180 observations. \textit{Naive $t$} treats the per-contract correlations as independent: it is the mean divided by the cross-contract standard deviation over the square root of the number of contracts. \textit{Slope} and \textit{DK $t$} are the slope of regression (\ref{eq:reg}) for the same target and its Driscoll and Kraay (1998) $t$-statistic, which allows for correlation across contracts on the same day and for overlapping returns. The columns that are the day's own return are left out.
+\end{legend}
+\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Column & $h$ & Mean IC & Contracts & Naive $t$ & Slope & DK $t$ \\
+\midrule
+\tabinput{tables/naive.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\begin{table}[p]
+\caption{Past Returns, Price, Volume, and Volatility as Predictors}\label{tab:price}
+\begin{legend}
+This table reports the slope $b_h$ of regression (\ref{eq:reg}) when the signal is one of the controls of Section II.C: the contract's log return over the past 1, 5, 20, or 60 days, scaled by $\sigma_{i,t}$ times the square root of the window, and the z-scores of its log price, its log dollar volume, and its log ex ante volatility against the previous 60 days, computed as in equation (\ref{eq:z}). Each signal is clipped at $\pm 3$. The target is the volatility-scaled forward return over $h$ days. Driscoll and Kraay (1998) $t$-statistics are in parentheses.
+\end{legend}
+\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Signal & 1 day & 2 days & 3 days & 5 days & 10 days & 20 days \\
+\midrule
+\tabinput{tables/price_signals.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\begin{table}[p]
+\caption{Signals Linked to the Price}\label{tab:link}
+\begin{legend}
+This table groups the columns by their within-contract elasticity $e_P$ to the price, holding dollar volume fixed (Appendix~A): columns that fall with the price, columns with no strong link, and columns that rise with it. \textit{Columns} is the number of columns in each group, \textit{Mean $e_P$} the group average, and \textit{Corr.\ with price} the average correlation, on universe contract-days, between a column's trailing z-score and the trailing z-score of the log price. The next columns report the share of column-horizon tests with $|t| > 1.96$ and the mean $|t|$, without and with the controls of Section II.C. The volatility-scaled forward return is the target.
+\end{legend}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+ & & & Corr.\ with & \multicolumn{2}{c}{$|t| > 1.96$ (\%)} & \multicolumn{2}{c}{Mean $|t|$} \\
+\cmidrule(lr){5-6}\cmidrule(l){7-8}
+Price link & Columns & Mean $e_P$ & price & None & Controls & None & Controls \\
+\midrule
+\tabinput{tables/link.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\begin{table}[p]
+\caption{Returns Net of Bitcoin: The Columns with the Largest $t$-Statistics after Controls}\label{tab:top}
+\begin{legend}
+This table reports the slope $b_h$ of regression (\ref{eq:reg}) at each horizon for the eight columns with the largest $|t|$ after controls at any horizon, when the target is the BTC-hedged return: the forward return less the contract's trailing 60-day Bitcoin beta times the Bitcoin contract's return, scaled by ex ante volatility. Panel A has no controls; Panel B adds the controls of Section II.C. $e_P$ is the column's elasticity to the price (Appendix~A). Driscoll and Kraay (1998) $t$-statistics are in parentheses. The bootstrap critical value for the largest $|t|$ in this family with controls is \critBootResCtrl{} (Table~\ref{tab:mtest}).
+\end{legend}
+\centering\small
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Column & $e_P$ & 1 day & 2 days & 3 days & 5 days & 10 days & 20 days \\
+\midrule
+\tabinput{tables/top.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\begin{table}[p]
+\caption{Out-of-Sample Stability of the Selected Columns}\label{tab:robust}
+\begin{legend}
+This table reports regression (\ref{eq:reg}) for the columns chosen with data from June 2020 to May 2023 only (Section V), each at its chosen horizon $h$. Panel A lists the columns chosen on the volatility-scaled return and Panel B those chosen on the BTC-hedged return. \textit{Full}, \textit{First half} and \textit{Second half} are the slopes with controls, for the target on which the column was chosen, over the full sample, June 2020 to May 2023, and June 2023 to November 2026. \textit{No controls} is the full-sample slope for the same target without controls, \textit{Sign} uses the sign of the forward return, and \textit{Other} uses the other of the two return targets (BTC-hedged in Panel A, volatility-scaled in Panel B), all without controls. Driscoll and Kraay (1998) $t$-statistics are in parentheses.
+\end{legend}
+\centering\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{With controls} & \multicolumn{3}{c}{Full sample, no controls} \\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Column & $h$ & Full & First half & Second half & No controls & Sign & Other \\
+\midrule
+\tabinput{tables/robust.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\begin{table}[p]
+\caption{Time-Series Portfolios}\label{tab:portfolios}
+\begin{legend}
+This table reports daily-rebalanced time-series portfolios. For each column chosen in Section V, the position in contract $i$ at the close of day $t$ is $s\cdot\mathrm{clip}(u_{i,t},-1,1)\cdot 0.02/\sigma_{i,t}$, where $u_{i,t}$ is the column's z-score net of the controls (projection estimated on the first half), $s$ the sign of the first-half slope, and $\sigma_{i,t}$ the ex ante volatility; each contract gets 1/100 of the book, and the book holds $h$ overlapping cohorts, as in Jegadeesh and Titman (1993). The composite averages the clipped signals. Hedged portfolios use columns chosen on the BTC-hedged return and earn each contract's return less its trailing Bitcoin beta times the Bitcoin contract's return; their turnover includes the hedge. The reversal and momentum portfolios use the past 1-day and 20-day volatility-scaled return. \textit{Mean} and \textit{Vol.} are annualized, in percent; \textit{$t$} uses Newey and West (1987) standard errors with 10 lags; \textit{Turnover} is the average daily turnover, in percent of the book; \textit{Break-even} is the one-way cost, in basis points of turnover, that sets the mean return to zero; \textit{Net SR} is the Sharpe ratio after a cost of 5 basis points of turnover and after funding payments. All figures are from daily bars on Binance USDT perpetuals over the periods shown.
+\end{legend}
+\centering\small\renewcommand{\arraystretch}{0.9}\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Portfolio & Mean & Vol. & Sharpe & $t$ & Turnover & Break-even & Net SR \\
+\midrule
+\tabinput{tables/portfolios.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_horizons.pdf}
+\caption{Predictability from Five Minutes to Twenty Days}\label{fig:horizons}
+\begin{legend}
+Panel A shows, at each horizon, the largest Driscoll and Kraay (1998) $|t|$ among the \nColumns{} columns in regression (\ref{eq:reg}), without controls (solid) and with the controls of Section II.C (dashed), on five-minute, hourly, and daily bars; the dotted lines are the bootstrap critical values for the largest $|t|$ in each family without controls. Panel B shows the share of columns with $|t| > 1.96$ without controls. The dotted line in the colour of each bar size is the 95th percentile of that share in the bootstrap samples under the null, which keep the dependence among the tests; the grey dotted line marks 5\%, the benchmark for independent tests. Both axes of Panel A use a log scale. The target is the volatility-scaled forward return.
+\end{legend}
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_universe.pdf}
+\caption{The Universe over Time}\label{fig:universe}
+\begin{legend}
+Panel A shows the number of contracts in the universe each day and the number of crypto USDT perpetuals on Binance with data that day; a contract's data begin on the first day of a calendar month, which can be weeks or months after its listing (Section I). Panel B shows, on a log scale, the total daily dollar volume of all universe contracts and the lowest average daily dollar volume of a universe contract over the trailing 30 days. For a contract with less than 30 days of data, the average is over the days it has; before June 2021, when every listed contract is in the universe, the least-traded contract is often one that has just been listed.
+\end{legend}
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_tdist.pdf}
+\caption{Distribution of $t$-Statistics}\label{fig:tdist}
+\begin{legend}
+The histograms show the Driscoll and Kraay (1998) $t$-statistics of $b_h$ in regression (\ref{eq:reg}) on daily bars for every column and horizon, without controls (Panel A) and with the controls of Section II.C (Panel B), which leaves out the three columns that are the day's own return. The target is the volatility-scaled forward return. The curve is the standard normal density, the distribution under the null for independent tests.
+\end{legend}
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3_link.pdf}
+\caption{Predictive Power and the Link to the Price}\label{fig:link}
+\begin{legend}
+Each point is a column at the 1-day or the 20-day horizon on daily bars, leaving out the three columns that are the day's own return. The horizontal axis is the correlation, on universe contract-days, between the column's trailing z-score and the trailing z-score of the log price. The vertical axis is the $t$-statistic of $b_h$ in regression (\ref{eq:reg}) for the volatility-scaled forward return, without controls (Panel A) and with controls (Panel B). The dotted lines mark $\pm 1.96$.
+\end{legend}
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/fig4_split.pdf}
+\caption{First Half against Second Half}\label{fig:split}
+\begin{legend}
+Each point is a column and horizon on daily bars. The axes are the $t$-statistics of $b_h$ in regression (\ref{eq:reg}) for the volatility-scaled forward return, estimated from June 2020 to May 2023 and from June 2023 to November 2026, without controls (Panel A) and with controls (Panel B); Panel B leaves out the three columns that are the day's own return. The dotted lines mark $\pm 1.96$.
+\end{legend}
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/fig5_horizon.pdf}
+\caption{Returns Net of Bitcoin: Slopes by Horizon}\label{fig:horizon}
+\begin{legend}
+The figure shows the full-sample slope $b_h$ of regression (\ref{eq:reg}) with controls on daily bars, at each horizon, when the target is the BTC-hedged return, for the columns that pass the Benjamini and Hochberg (1995) procedure in that family at any horizon (at most five, in order of their largest $|t|$). The bars are $\pm 1.96$ Driscoll and Kraay (1998) standard errors.
+\end{legend}
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/fig6_cumulative.pdf}
+\caption{Cumulative Returns of the Time-Series Portfolios}\label{fig:cum}
+\begin{legend}
+The figure shows the cumulative sum of daily returns, before costs and funding, of the composite portfolios and the price-based portfolios of Table~\ref{tab:portfolios}. For display, each series is scaled to an annualized volatility of 10\% measured from June 2020 to May 2023, so that the scaling uses no later data. The columns and the signs of their positions are chosen with data up to May 2023, marked by the dashed line; returns after it are out of sample.
+\end{legend}
+\end{figure}

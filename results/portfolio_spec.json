@@ -1,0 +1,125 @@
+{
+ "rule": [
+  "Rule, fixed before looking at the second half:",
+  "  1. For each column, use the volatility-scaled target (and, for the hedged portfolios, the",
+  "     BTC-hedged target) with controls, estimated on June 2020 to May 2023 (t_ctrl_A), at every",
+  "     horizon; keep the horizon with the largest |t_ctrl_A|.",
+  "  2. Keep columns with |t_ctrl_A| > 3.0, the hurdle of Harvey, Liu and Zhu (2016). Columns that",
+  "     are the bar's own return are left out: the controls absorb them by construction.",
+  "  3. Walk down the list in order of |t_ctrl_A| and drop any column whose signal has a correlation",
+  "     above 0.8 in absolute value, on June 2020 to May 2023, with a column already kept. Keep at",
+  "     most MAX_SIGNALS.",
+  "  4. The sign of each position is the sign of the first-half slope; the holding period is the",
+  "     chosen horizon."
+ ],
+ "relaxed": false,
+ "n_passing_A": 4,
+ "signals": [
+  {
+   "dataset": "run_structure",
+   "column": "sell_run_max_len",
+   "h": 1,
+   "sign": -1.0,
+   "t_ctrl_A": -3.43773,
+   "b_ctrl_A": -0.0320513
+  },
+  {
+   "dataset": "l2_imbalance",
+   "column": "imbalance_5_avg",
+   "h": 20,
+   "sign": -1.0,
+   "t_ctrl_A": -3.2376,
+   "b_ctrl_A": -0.0264217
+  },
+  {
+   "dataset": "run_structure",
+   "column": "run_imbalance",
+   "h": 5,
+   "sign": 1.0,
+   "t_ctrl_A": 3.15819,
+   "b_ctrl_A": 0.0231887
+  },
+  {
+   "dataset": "impact",
+   "column": "impact_per_notional",
+   "h": 3,
+   "sign": 1.0,
+   "t_ctrl_A": 3.00483,
+   "b_ctrl_A": 0.0407317
+  }
+ ],
+ "composite_h": 4,
+ "relaxed_hedged": false,
+ "n_passing_A_hedged": 6,
+ "signals_hedged": [
+  {
+   "dataset": "basis",
+   "column": "basis_mean",
+   "h": 10,
+   "sign": 1.0,
+   "t_ctrl_A": 3.53914,
+   "b_ctrl_A": 0.0832507
+  },
+  {
+   "dataset": "l1_imbalance",
+   "column": "ask_percentage",
+   "h": 10,
+   "sign": -1.0,
+   "t_ctrl_A": -3.36871,
+   "b_ctrl_A": -0.0124204
+  },
+  {
+   "dataset": "run_structure",
+   "column": "sell_run_max_len",
+   "h": 20,
+   "sign": -1.0,
+   "t_ctrl_A": -3.03603,
+   "b_ctrl_A": -0.0357984
+  },
+  {
+   "dataset": "open_interest",
+   "column": "open_interest_notional",
+   "h": 20,
+   "sign": -1.0,
+   "t_ctrl_A": -3.02864,
+   "b_ctrl_A": -0.0826381
+  }
+ ],
+ "composite_h_hedged": 15,
+ "figure_columns": [
+  {
+   "dataset": "run_structure",
+   "column": "sell_run_max_len"
+  },
+  {
+   "dataset": "l2_imbalance",
+   "column": "imbalance_5_avg"
+  },
+  {
+   "dataset": "run_structure",
+   "column": "run_imbalance"
+  },
+  {
+   "dataset": "impact",
+   "column": "impact_per_notional"
+  }
+ ],
+ "figure_strategies": [
+  [
+   "composite",
+   "Composite"
+  ],
+  [
+   "hedged:composite",
+   "Composite, BTC-hedged"
+  ],
+  [
+   "reversal_1d",
+   "One-day reversal"
+  ],
+  [
+   "momentum_20d",
+   "Twenty-day momentum"
+  ]
+ ]
+}

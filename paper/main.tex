@@ -1,0 +1,57 @@
+\documentclass[12pt]{article}
+\usepackage{jfstyle}
+\input{numbers}
+\input{meta}
+
+\begin{document}
+
+% ---------------------------------------------------------------- title page
+\thispagestyle{empty}
+\renewcommand{\thefootnote}{\fnsymbol{footnote}}
+\begin{center}
+{\large\bfseries \PaperTitle}
+
+\vspace{18pt}
+DANIEL SZEMEREY and MARK ARON SZULYOVSZKY\footnote[1]{\AuthorNote}
+
+\vspace{6pt}
+\PaperDate
+\end{center}
+
+\vspace{6pt}
+\begin{jfabstract}
+\input{abstract}
+\end{jfabstract}
+
+\vspace{6pt}
+\noindent \textit{JEL classification:} G12, G14, G17.
+
+\noindent \textit{Keywords:} return predictability, market microstructure, order flow, liquidity, perpetual futures, multiple testing.
+
+\newpage
+\setcounter{page}{1}
+\setcounter{footnote}{0}
+\renewcommand{\thefootnote}{\arabic{footnote}}
+
+% ---------------------------------------------------------------- body
+\input{sec_intro}
+\input{sec_data_method}
+\input{sec_horizons}
+\input{sec_results}
+\input{sec_economic}
+\input{sec_conclusion}
+
+% ---------------------------------------------------------------- appendix
+\newpage
+\input{sec_appendix}
+
+% ---------------------------------------------------------------- references
+\newpage
+\input{references}
+
+% ---------------------------------------------------------------- tables and figures
+\setcounter{table}{0}\renewcommand{\thetable}{\Roman{table}}
+\setcounter{figure}{0}\renewcommand{\thefigure}{\arabic{figure}}
+\input{floats}
+
+\end{document}

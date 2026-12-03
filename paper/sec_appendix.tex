@@ -1,0 +1,27 @@
+\begin{center}
+\textbf{Appendix A. Data, Definitions, and Code}
+\end{center}
+\jfappendix{A}
+
+The data are five-minute, hourly, and daily bars of 19 datasets for Binance USDT-margined perpetual futures, downloaded from the \textit{Aperiodic} interface (version 4.5.1 of its Python client) on \DownloadDate. Contracts are identified by their Atlas identifiers, for example \texttt{perpetual-\allowbreak{}BTC-\allowbreak{}USDT:USDT}. A daily bar covers one calendar day in UTC, and every bar is stamped with its start. Each file of the interface covers one month for dates before August 1, 2026, and one day thereafter; for the daily sample, we request each contract from 100 days before its first day in the universe to 30 days after its last. For each intraday sample, we request each contract from 70 days before its first day in that sample to 2 days after its last, and the Bitcoin contract over the whole period, since the hedged target needs its return on every bar.
+
+Table~AI lists the \nColumns{} columns with the definition the interface's catalog gives for each, and the within-contract elasticity of the column to the price, holding dollar volume fixed. The elasticity is the coefficient $e_P$ in the regression
+\begin{equation}
+\ln |x_{i,t}| = a_i + e_P \ln P_{i,t} + e_V \ln \mathit{DV}_{i,t} + u_{i,t},
+\label{eq:elast}
+\end{equation}
+estimated on universe contract-days with a fixed effect for each contract, where $\mathit{DV}_{i,t}$ is the day's dollar volume. A column measured in units of price has $e_P$ near one, a column measured in units of the base asset has $e_P$ near minus one, and a column in dollars or a ratio of like quantities has $e_P$ near zero. For three groups of columns the elasticities disagree with the catalog's wording. The taker volumes in the flow dataset behave as dollar amounts; the size-bucket shares in the flow and trade-size datasets behave as ratios of notional to notional; and the trade sizes of the trade-size dataset, described as quantities, behave as dollar amounts: the smallest trade has an elasticity of \ePLot{}, as a minimum lot in coins times the price would, and the largest has one near zero. The catalog gives no definition for the open interest in dollars, which equals the open interest times the mark price. Table~AI gives the corrected definitions, marked with a dagger.
+
+{\sloppy The code that builds the sample and produces every table and figure is a set of short Python scripts: \texttt{download.py} (the download), \texttt{universe.py} (the daily universe), \texttt{panel.py} (signals, targets, controls, and the elasticities), \texttt{describe.py} (Table~I), \texttt{tests.py} (the daily regressions of Section~IV), \texttt{intraday.py} (the five-minute and hourly samples and signals), \texttt{tests\_\allowbreak{}intraday.py} (the intraday regressions of Section~III), \texttt{mtest.py} (the multiple-testing procedures), \texttt{calibrate.py} (the size check of Section~IV.B), \texttt{select\_signals.py} and \texttt{portfolios.py} (Section~V), and \texttt{tables.py}, \texttt{results\_tables.py}, \texttt{intraday\_\allowbreak{}tables.py}, and \texttt{figures.py}, which write every number in the text, the tables, and the figures from the results files.\par}
+
+\input{tables/appendix_columns}
+
+\newpage
+\begin{center}
+\textbf{Appendix B. Full Results}
+\end{center}
+\jfappendix{B}
+
+Table~BI reports the pooled slope of regression (\ref{eq:reg}) and its $t$-statistic for every column at the 1-, 5- and 20-day horizons, without and with controls. The results files report all six horizons, all three targets, both halves of the sample, and the mean information coefficient of equation (\ref{eq:ic}).
+
+\input{tables/appendix_grid}

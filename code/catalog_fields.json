@@ -1,0 +1,980 @@
+{
+ "source": "https://aperiodic.io/catalog (field definitions as published on 2026-12-01)",
+ "datasets": [
+  {
+   "id": "flow",
+   "fields": [
+    {
+     "name": "taker_buy_volume",
+     "description": "Total buy-side traded quantity in the interval"
+    },
+    {
+     "name": "taker_sell_volume",
+     "description": "Total sell-side traded quantity in the interval"
+    },
+    {
+     "name": "taker_buy_count",
+     "description": "Number of buy-side trades in the interval"
+    },
+    {
+     "name": "taker_sell_count",
+     "description": "Number of sell-side trades in the interval"
+    },
+    {
+     "name": "volume_delta",
+     "description": "Buy-side traded quantity minus sell-side traded quantity"
+    },
+    {
+     "name": "volume_delta_notional",
+     "description": "Buy-side traded notional minus sell-side traded notional"
+    },
+    {
+     "name": "flow_entropy",
+     "description": "Entropy of the buy-versus-sell quantity split in the interval"
+    },
+    {
+     "name": "flow_toxicity_score",
+     "description": "Past-normalized signed notional flow multiplied by past-normalized short-horizon realized volatility"
+    },
+    {
+     "name": "taker_buy_sell_ratio",
+     "description": "Buy-side traded quantity divided by sell-side traded quantity"
+    },
+    {
+     "name": "taker_buy_sell_count_ratio",
+     "description": "Buy-side trade count divided by sell-side trade count"
+    },
+    {
+     "name": "taker_buy_sell_percentage",
+     "description": "Share of traded quantity that came from buy-side trades"
+    },
+    {
+     "name": "taker_buy_sell_count_percentage",
+     "description": "Share of trades that were buy-side trades"
+    },
+    {
+     "name": "taker_buy_small_order_volume",
+     "description": "Total buy-side notional from small trades under $100"
+    },
+    {
+     "name": "taker_buy_small_order_count",
+     "description": "Number of buy-side trades under $100"
+    },
+    {
+     "name": "taker_buy_medium_order_volume",
+     "description": "Total buy-side notional from medium trades from $100 to under $1,000"
+    },
+    {
+     "name": "taker_buy_medium_order_count",
+     "description": "Number of buy-side trades from $100 to under $1,000"
+    },
+    {
+     "name": "taker_buy_large_order_volume",
+     "description": "Total buy-side notional from large trades of at least $1,000"
+    },
+    {
+     "name": "taker_buy_large_order_count",
+     "description": "Number of buy-side trades of at least $1,000"
+    },
+    {
+     "name": "taker_sell_small_order_volume",
+     "description": "Total sell-side notional from small trades under $100"
+    },
+    {
+     "name": "taker_sell_small_order_count",
+     "description": "Number of sell-side trades under $100"
+    },
+    {
+     "name": "taker_sell_medium_order_volume",
+     "description": "Total sell-side notional from medium trades from $100 to under $1,000"
+    },
+    {
+     "name": "taker_sell_medium_order_count",
+     "description": "Number of sell-side trades from $100 to under $1,000"
+    },
+    {
+     "name": "taker_sell_large_order_volume",
+     "description": "Total sell-side notional from large trades of at least $1,000"
+    },
+    {
+     "name": "taker_sell_large_order_count",
+     "description": "Number of sell-side trades of at least $1,000"
+    },
+    {
+     "name": "taker_buy_small_order_percentage",
+     "description": "Ratio of small buy-side trade notional to total buy-side traded quantity"
+    },
+    {
+     "name": "taker_buy_medium_order_percentage",
+     "description": "Ratio of medium buy-side trade notional to total buy-side traded quantity"
+    },
+    {
+     "name": "taker_buy_large_order_percentage",
+     "description": "Ratio of large buy-side trade notional to total buy-side traded quantity"
+    },
+    {
+     "name": "taker_buy_small_order_count_percentage",
+     "description": "Share of buy-side trades that were small trades"
+    },
+    {
+     "name": "taker_buy_medium_order_count_percentage",
+     "description": "Share of buy-side trades that were medium trades"
+    },
+    {
+     "name": "taker_buy_large_order_count_percentage",
+     "description": "Share of buy-side trades that were large trades"
+    },
+    {
+     "name": "taker_sell_small_order_percentage",
+     "description": "Ratio of small sell-side trade notional to total sell-side traded quantity"
+    },
+    {
+     "name": "taker_sell_medium_order_percentage",
+     "description": "Ratio of medium sell-side trade notional to total sell-side traded quantity"
+    },
+    {
+     "name": "taker_sell_large_order_percentage",
+     "description": "Ratio of large sell-side trade notional to total sell-side traded quantity"
+    },
+    {
+     "name": "taker_sell_small_order_count_percentage",
+     "description": "Share of sell-side trades that were small trades"
+    },
+    {
+     "name": "taker_sell_medium_order_count_percentage",
+     "description": "Share of sell-side trades that were medium trades"
+    },
+    {
+     "name": "taker_sell_large_order_count_percentage",
+     "description": "Share of sell-side trades that were large trades"
+    }
+   ]
+  },
+  {
+   "id": "trade_size",
+   "fields": [
+    {
+     "name": "small_order_volume",
+     "description": "Total traded notional from small trades under $100"
+    },
+    {
+     "name": "small_order_count",
+     "description": "Number of trades under $100"
+    },
+    {
+     "name": "medium_order_volume",
+     "description": "Total traded notional from medium trades from $100 to under $1,000"
+    },
+    {
+     "name": "medium_order_count",
+     "description": "Number of trades from $100 to under $1,000"
+    },
+    {
+     "name": "large_order_volume",
+     "description": "Total traded notional from large trades of at least $1,000"
+    },
+    {
+     "name": "large_order_count",
+     "description": "Number of trades of at least $1,000"
+    },
+    {
+     "name": "volume",
+     "description": "Total traded quantity in the interval"
+    },
+    {
+     "name": "n_trades",
+     "description": "Number of trades in the interval"
+    },
+    {
+     "name": "small_order_percentage",
+     "description": "Ratio of small-trade notional to total traded quantity"
+    },
+    {
+     "name": "medium_order_percentage",
+     "description": "Ratio of medium-trade notional to total traded quantity"
+    },
+    {
+     "name": "large_order_percentage",
+     "description": "Ratio of large-trade notional to total traded quantity"
+    },
+    {
+     "name": "small_order_count_percentage",
+     "description": "Share of trades that were small trades"
+    },
+    {
+     "name": "medium_order_count_percentage",
+     "description": "Share of trades that were medium trades"
+    },
+    {
+     "name": "large_order_count_percentage",
+     "description": "Share of trades that were large trades"
+    },
+    {
+     "name": "trade_amount_mean",
+     "description": "Average trade quantity"
+    },
+    {
+     "name": "trade_amount_median",
+     "description": "Median trade quantity"
+    },
+    {
+     "name": "trade_amount_std",
+     "description": "Standard deviation of trade quantity"
+    },
+    {
+     "name": "trade_amount_variance",
+     "description": "Variance of trade quantity"
+    },
+    {
+     "name": "trade_amount_skewness",
+     "description": "Skewness of the trade-quantity distribution"
+    },
+    {
+     "name": "trade_amount_kurtosis",
+     "description": "Kurtosis of the trade-quantity distribution"
+    },
+    {
+     "name": "trade_amount_min",
+     "description": "Smallest trade quantity in the interval"
+    },
+    {
+     "name": "trade_amount_max",
+     "description": "Largest trade quantity in the interval"
+    },
+    {
+     "name": "trade_amount_range_ratio",
+     "description": "Largest trade quantity divided by smallest trade quantity"
+    },
+    {
+     "name": "trade_amount_cv",
+     "description": "Coefficient of variation of trade quantity"
+    }
+   ]
+  },
+  {
+   "id": "range",
+   "fields": [
+    {
+     "name": "range",
+     "description": "Highest trade price minus lowest trade price"
+    },
+    {
+     "name": "range_bps",
+     "description": "High-low trade price range in basis points of the closing price"
+    },
+    {
+     "name": "price_mean",
+     "description": "Average trade price in the interval"
+    },
+    {
+     "name": "price_median",
+     "description": "Median trade price in the interval"
+    },
+    {
+     "name": "price_std",
+     "description": "Standard deviation of trade prices in the interval"
+    },
+    {
+     "name": "price_variance",
+     "description": "Variance of trade prices in the interval"
+    },
+    {
+     "name": "price_skewness",
+     "description": "Skewness of the trade-price distribution"
+    },
+    {
+     "name": "price_kurtosis",
+     "description": "Kurtosis of the trade-price distribution"
+    },
+    {
+     "name": "price_range_ratio",
+     "description": "Highest trade price divided by lowest trade price"
+    },
+    {
+     "name": "price_cv",
+     "description": "Coefficient of variation of trade price"
+    }
+   ]
+  },
+  {
+   "id": "impact",
+   "fields": [
+    {
+     "name": "amihud_like",
+     "description": "Absolute interval return divided by total traded notional"
+    },
+    {
+     "name": "kyle_like_lambda",
+     "description": "Covariance of trade returns and signed trade size divided by signed-size variance"
+    },
+    {
+     "name": "impact_per_notional",
+     "description": "Absolute interval return divided by absolute signed notional flow"
+    },
+    {
+     "name": "large_trade_reversal",
+     "description": "Average five-trade-ahead return after trades in the top 10% by notional"
+    },
+    {
+     "name": "directional_impact_asymmetry",
+     "description": "Average buy-trade price impact minus average sell-trade price impact"
+    }
+   ]
+  },
+  {
+   "id": "updownticks",
+   "fields": [
+    {
+     "name": "uptick_count",
+     "description": "Number of trades priced above the previous trade"
+    },
+    {
+     "name": "downtick_count",
+     "description": "Number of trades priced below the previous trade"
+    },
+    {
+     "name": "unchanged_count",
+     "description": "Number of trades priced the same as the previous trade"
+    },
+    {
+     "name": "uptick_volume",
+     "description": "Total traded quantity on upticks"
+    },
+    {
+     "name": "downtick_volume",
+     "description": "Total traded quantity on downticks"
+    },
+    {
+     "name": "unchanged_volume",
+     "description": "Total traded quantity on unchanged ticks"
+    },
+    {
+     "name": "uptick_downtick_volume_ratio",
+     "description": "Uptick traded quantity divided by downtick traded quantity"
+    },
+    {
+     "name": "uptick_downtick_count_ratio",
+     "description": "Uptick trade count divided by downtick trade count"
+    },
+    {
+     "name": "uptick_count_percentage",
+     "description": "Share of trades that were upticks"
+    },
+    {
+     "name": "downtick_count_percentage",
+     "description": "Share of trades that were downticks"
+    },
+    {
+     "name": "unchanged_count_percentage",
+     "description": "Share of trades that were unchanged ticks"
+    },
+    {
+     "name": "uptick_volume_percentage",
+     "description": "Share of traded quantity that occurred on upticks"
+    },
+    {
+     "name": "downtick_volume_percentage",
+     "description": "Share of traded quantity that occurred on downticks"
+    },
+    {
+     "name": "unchanged_volume_percentage",
+     "description": "Share of traded quantity that occurred on unchanged ticks"
+    }
+   ]
+  },
+  {
+   "id": "run_structure",
+   "fields": [
+    {
+     "name": "buy_run_max_len",
+     "description": "Longest consecutive run of buy-side trades"
+    },
+    {
+     "name": "sell_run_max_len",
+     "description": "Longest consecutive run of sell-side trades"
+    },
+    {
+     "name": "buy_run_mean_len",
+     "description": "Average length of consecutive buy-side runs"
+    },
+    {
+     "name": "sell_run_mean_len",
+     "description": "Average length of consecutive sell-side runs"
+    },
+    {
+     "name": "run_imbalance",
+     "description": "Normalized difference between the longest buy run and longest sell run"
+    },
+    {
+     "name": "flip_rate",
+     "description": "Share of trades whose side flipped versus the previous trade"
+    },
+    {
+     "name": "price_change_on_flip",
+     "description": "Average absolute price change when trade direction flips"
+    }
+   ]
+  },
+  {
+   "id": "returns",
+   "fields": [
+    {
+     "name": "logret_var",
+     "description": "Variance of log returns within the interval"
+    },
+    {
+     "name": "realized_vol",
+     "description": "Square root of the sum of squared log returns in the interval"
+    },
+    {
+     "name": "bipower_variation",
+     "description": "Jump-robust volatility estimate built from adjacent absolute log returns"
+    },
+    {
+     "name": "jump_ratio",
+     "description": "Share of realized variance not explained by bipower variation"
+    },
+    {
+     "name": "ret_autocorr_lag1",
+     "description": "Lag-one autocorrelation of log returns within the interval"
+    },
+    {
+     "name": "trendiness",
+     "description": "Absolute net log return divided by total absolute log return"
+    }
+   ]
+  },
+  {
+   "id": "slippage",
+   "fields": [
+    {
+     "name": "slippage_mean",
+     "description": "Average slippage in price units versus the prevailing quote"
+    },
+    {
+     "name": "slippage_bps_mean",
+     "description": "Average slippage in basis points versus the prevailing quote"
+    },
+    {
+     "name": "slippage_bps_std",
+     "description": "Standard deviation of slippage in basis points"
+    },
+    {
+     "name": "slippage_bps_median",
+     "description": "Median slippage in basis points"
+    },
+    {
+     "name": "slippage_bps_p95",
+     "description": "95th percentile slippage in basis points"
+    },
+    {
+     "name": "slippage_bps_vwap",
+     "description": "Trade-size-weighted average slippage in basis points"
+    },
+    {
+     "name": "slippage_bps_buy_mean",
+     "description": "Average slippage in basis points for buy-side trades"
+    },
+    {
+     "name": "slippage_bps_sell_mean",
+     "description": "Average slippage in basis points for sell-side trades"
+    },
+    {
+     "name": "slippage_bps_buy_sell_ratio",
+     "description": "Buy-side average slippage divided by sell-side average slippage"
+    },
+    {
+     "name": "slippage_bps_sell_buy_ratio",
+     "description": "Sell-side average slippage divided by buy-side average slippage"
+    }
+   ]
+  },
+  {
+   "id": "basis",
+   "fields": [
+    {
+     "name": "basis",
+     "description": "Last mark price minus index price in the interval"
+    },
+    {
+     "name": "basis_bps",
+     "description": "Last mark-versus-index spread in basis points of the index price"
+    },
+    {
+     "name": "mark_price_spread",
+     "description": "Last mark price minus last traded price in the interval"
+    },
+    {
+     "name": "mark_price_spread_bps",
+     "description": "Last mark-versus-last-price spread in basis points of the last price"
+    },
+    {
+     "name": "basis_mean",
+     "description": "Average mark price minus index price in the interval"
+    },
+    {
+     "name": "basis_bps_std",
+     "description": "Standard deviation of the mark-versus-index spread in basis points"
+    },
+    {
+     "name": "mark_price_spread_mean",
+     "description": "Average mark price minus last traded price in the interval"
+    },
+    {
+     "name": "mark_price_spread_bps_std",
+     "description": "Standard deviation of the mark-versus-last-price spread in basis points"
+    }
+   ]
+  },
+  {
+   "id": "funding",
+   "fields": [
+    {
+     "name": "funding_rate",
+     "description": "Last funding rate observed in the interval"
+    },
+    {
+     "name": "funding_rate_update_frequency",
+     "description": "Average number of funding-rate updates per second in the interval"
+    },
+    {
+     "name": "funding_rate_avg_update_interval",
+     "description": "Average seconds between funding-rate updates in the interval"
+    }
+   ]
+  },
+  {
+   "id": "open_interest",
+   "fields": [
+    {
+     "name": "open_interest",
+     "description": "Last open interest value in the interval"
+    },
+    {
+     "name": "open_interest_pct_change",
+     "description": "Percentage change in open interest from the first value to the last value in the interval"
+    },
+    {
+     "name": "open_interest_volatility",
+     "description": "Standard deviation of tick-to-tick open-interest percentage changes in the interval"
+    },
+    {
+     "name": "oi_price_change_ratio",
+     "description": "Open-interest return divided by mark-price return over the interval"
+    }
+   ]
+  },
+  {
+   "id": "derivative_price",
+   "fields": [
+    {
+     "name": "last_price",
+     "description": "Last traded price observed in the interval"
+    },
+    {
+     "name": "index_price",
+     "description": "Last index price observed in the interval"
+    },
+    {
+     "name": "mark_price",
+     "description": "Last mark price observed in the interval"
+    },
+    {
+     "name": "last_price_pct_change",
+     "description": "Percentage change from the first last price to the final last price in the interval"
+    },
+    {
+     "name": "index_price_pct_change",
+     "description": "Percentage change from the first index price to the final index price in the interval"
+    },
+    {
+     "name": "mark_price_pct_change",
+     "description": "Percentage change from the first mark price to the final mark price in the interval"
+    },
+    {
+     "name": "mark_index_pct_change_ratio",
+     "description": "Mark-price return divided by index-price return over the interval"
+    },
+    {
+     "name": "mark_last_pct_change_ratio",
+     "description": "Mark-price return divided by last-price return over the interval"
+    },
+    {
+     "name": "index_last_pct_change_ratio",
+     "description": "Index-price return divided by last-price return over the interval"
+    }
+   ]
+  },
+  {
+   "id": "ohlcv",
+   "fields": [
+    {
+     "name": "open",
+     "description": "First trade price in the interval"
+    },
+    {
+     "name": "high",
+     "description": "Highest trade price in the interval"
+    },
+    {
+     "name": "low",
+     "description": "Lowest trade price in the interval"
+    },
+    {
+     "name": "close",
+     "description": "Last trade price in the interval"
+    },
+    {
+     "name": "volume",
+     "description": "Total traded quantity in the interval"
+    },
+    {
+     "name": "volume_notional",
+     "description": "Total traded notional in the interval"
+    }
+   ]
+  },
+  {
+   "id": "vtwap",
+   "fields": [
+    {
+     "name": "vwap",
+     "description": "Trade-size-weighted average price in the interval"
+    },
+    {
+     "name": "twap",
+     "description": "Arithmetic average trade price in the interval"
+    }
+   ]
+  },
+  {
+   "id": "l1_price",
+   "fields": [
+    {
+     "name": "ask_price",
+     "description": "Last best ask price in the interval"
+    },
+    {
+     "name": "bid_price",
+     "description": "Last best bid price in the interval"
+    },
+    {
+     "name": "ask_amount",
+     "description": "Last best ask quantity in the interval"
+    },
+    {
+     "name": "bid_amount",
+     "description": "Last best bid quantity in the interval"
+    },
+    {
+     "name": "quote_update_frequency",
+     "description": "Number of top-of-book quote updates in the interval"
+    },
+    {
+     "name": "avg_update_interval",
+     "description": "Average milliseconds between top-of-book quote updates"
+    },
+    {
+     "name": "midprice",
+     "description": "Midpoint between the last best bid and ask prices"
+    },
+    {
+     "name": "weighted_midprice",
+     "description": "Midprice weighted by the opposite-side top-of-book quantity"
+    },
+    {
+     "name": "bid_price_twap",
+     "description": "Average best bid price in the interval"
+    },
+    {
+     "name": "ask_price_twap",
+     "description": "Average best ask price in the interval"
+    },
+    {
+     "name": "bid_price_vwap",
+     "description": "Bid-price average weighted by best bid quantity"
+    },
+    {
+     "name": "ask_price_vwap",
+     "description": "Ask-price average weighted by best ask quantity"
+    }
+   ]
+  },
+  {
+   "id": "l1_imbalance",
+   "fields": [
+    {
+     "name": "imbalance",
+     "description": "Last best-bid quantity minus best-ask quantity in the interval"
+    },
+    {
+     "name": "imbalance_ratio",
+     "description": "Last normalized difference between best-bid and best-ask quantity"
+    },
+    {
+     "name": "bid_ask_ratio",
+     "description": "Last best-bid quantity divided by best-ask quantity"
+    },
+    {
+     "name": "bid_percentage",
+     "description": "Last share of top-of-book quantity resting on the bid side"
+    },
+    {
+     "name": "ask_percentage",
+     "description": "Last share of top-of-book quantity resting on the ask side"
+    },
+    {
+     "name": "imbalance_avg",
+     "description": "Average best-bid quantity minus best-ask quantity in the interval"
+    },
+    {
+     "name": "imbalance_ratio_avg",
+     "description": "Average normalized bid-ask quantity imbalance in the interval"
+    },
+    {
+     "name": "bid_ask_ratio_avg",
+     "description": "Average best-bid quantity divided by best-ask quantity in the interval"
+    },
+    {
+     "name": "bid_percentage_avg",
+     "description": "Average share of top-of-book quantity on the bid side"
+    },
+    {
+     "name": "ask_percentage_avg",
+     "description": "Average share of top-of-book quantity on the ask side"
+    }
+   ]
+  },
+  {
+   "id": "l1_liquidity",
+   "fields": [
+    {
+     "name": "spread",
+     "description": "Last best ask price minus best bid price in the interval"
+    },
+    {
+     "name": "spread_bps",
+     "description": "Last bid-ask spread in basis points of the midprice"
+    },
+    {
+     "name": "spread_depth_ratio",
+     "description": "Last bid-ask spread divided by total top-of-book quantity"
+    },
+    {
+     "name": "total_depth",
+     "description": "Last total top-of-book quantity across bid and ask"
+    },
+    {
+     "name": "dollar_depth_bid",
+     "description": "Last bid-side top-of-book notional"
+    },
+    {
+     "name": "dollar_depth_ask",
+     "description": "Last ask-side top-of-book notional"
+    },
+    {
+     "name": "total_dollar_depth",
+     "description": "Last total top-of-book notional across bid and ask"
+    },
+    {
+     "name": "spread_avg",
+     "description": "Average bid-ask spread in the interval"
+    },
+    {
+     "name": "spread_bps_avg",
+     "description": "Average bid-ask spread in basis points over the interval"
+    },
+    {
+     "name": "spread_depth_ratio_avg",
+     "description": "Average spread-to-depth ratio over the interval"
+    },
+    {
+     "name": "total_depth_avg",
+     "description": "Average total top-of-book quantity across bid and ask in the interval"
+    },
+    {
+     "name": "dollar_depth_bid_avg",
+     "description": "Average bid-side top-of-book notional in the interval"
+    },
+    {
+     "name": "dollar_depth_ask_avg",
+     "description": "Average ask-side top-of-book notional in the interval"
+    },
+    {
+     "name": "total_dollar_depth_avg",
+     "description": "Average total top-of-book notional across bid and ask in the interval"
+    }
+   ]
+  },
+  {
+   "id": "l2_imbalance",
+   "fields": [
+    {
+     "name": "imbalance_5",
+     "description": "Last top-5 bid quantity minus top-5 ask quantity"
+    },
+    {
+     "name": "imbalance_10",
+     "description": "Last top-10 bid quantity minus top-10 ask quantity"
+    },
+    {
+     "name": "imbalance_20",
+     "description": "Last top-20 bid quantity minus top-20 ask quantity"
+    },
+    {
+     "name": "imbalance_25",
+     "description": "Last top-25 bid quantity minus top-25 ask quantity"
+    },
+    {
+     "name": "imbalance_ratio_5",
+     "description": "Last normalized difference between top-5 bid and ask quantity"
+    },
+    {
+     "name": "imbalance_ratio_10",
+     "description": "Last normalized difference between top-10 bid and ask quantity"
+    },
+    {
+     "name": "imbalance_ratio_20",
+     "description": "Last normalized difference between top-20 bid and ask quantity"
+    },
+    {
+     "name": "imbalance_ratio_25",
+     "description": "Last normalized difference between top-25 bid and ask quantity"
+    },
+    {
+     "name": "bid_ask_ratio_5",
+     "description": "Last top-5 bid quantity divided by top-5 ask quantity"
+    },
+    {
+     "name": "bid_ask_ratio_10",
+     "description": "Last top-10 bid quantity divided by top-10 ask quantity"
+    },
+    {
+     "name": "bid_ask_ratio_20",
+     "description": "Last top-20 bid quantity divided by top-20 ask quantity"
+    },
+    {
+     "name": "bid_ask_ratio_25",
+     "description": "Last top-25 bid quantity divided by top-25 ask quantity"
+    },
+    {
+     "name": "imbalance_5_avg",
+     "description": "Average top-5 bid quantity minus top-5 ask quantity in the interval"
+    },
+    {
+     "name": "imbalance_10_avg",
+     "description": "Average top-10 bid quantity minus top-10 ask quantity in the interval"
+    },
+    {
+     "name": "imbalance_20_avg",
+     "description": "Average top-20 bid quantity minus top-20 ask quantity in the interval"
+    },
+    {
+     "name": "imbalance_25_avg",
+     "description": "Average top-25 bid quantity minus top-25 ask quantity in the interval"
+    },
+    {
+     "name": "imbalance_ratio_5_avg",
+     "description": "Average normalized difference between top-5 bid and ask quantity in the interval"
+    },
+    {
+     "name": "imbalance_ratio_10_avg",
+     "description": "Average normalized difference between top-10 bid and ask quantity in the interval"
+    },
+    {
+     "name": "imbalance_ratio_20_avg",
+     "description": "Average normalized difference between top-20 bid and ask quantity in the interval"
+    },
+    {
+     "name": "imbalance_ratio_25_avg",
+     "description": "Average normalized difference between top-25 bid and ask quantity in the interval"
+    },
+    {
+     "name": "bid_ask_ratio_5_avg",
+     "description": "Average top-5 bid quantity divided by top-5 ask quantity in the interval"
+    },
+    {
+     "name": "bid_ask_ratio_10_avg",
+     "description": "Average top-10 bid quantity divided by top-10 ask quantity in the interval"
+    },
+    {
+     "name": "bid_ask_ratio_20_avg",
+     "description": "Average top-20 bid quantity divided by top-20 ask quantity in the interval"
+    },
+    {
+     "name": "bid_ask_ratio_25_avg",
+     "description": "Average top-25 bid quantity divided by top-25 ask quantity in the interval"
+    }
+   ]
+  },
+  {
+   "id": "l2_liquidity",
+   "fields": [
+    {
+     "name": "ask_agg_5",
+     "description": "Last total ask quantity across the top 5 levels"
+    },
+    {
+     "name": "ask_agg_10",
+     "description": "Last total ask quantity across the top 10 levels"
+    },
+    {
+     "name": "ask_agg_20",
+     "description": "Last total ask quantity across the top 20 levels"
+    },
+    {
+     "name": "ask_agg_25",
+     "description": "Last total ask quantity across the top 25 levels"
+    },
+    {
+     "name": "bid_agg_5",
+     "description": "Last total bid quantity across the top 5 levels"
+    },
+    {
+     "name": "bid_agg_10",
+     "description": "Last total bid quantity across the top 10 levels"
+    },
+    {
+     "name": "bid_agg_20",
+     "description": "Last total bid quantity across the top 20 levels"
+    },
+    {
+     "name": "bid_agg_25",
+     "description": "Last total bid quantity across the top 25 levels"
+    },
+    {
+     "name": "ask_agg_5_avg",
+     "description": "Average total ask quantity across the top 5 levels in the interval"
+    },
+    {
+     "name": "ask_agg_10_avg",
+     "description": "Average total ask quantity across the top 10 levels in the interval"
+    },
+    {
+     "name": "ask_agg_20_avg",
+     "description": "Average total ask quantity across the top 20 levels in the interval"
+    },
+    {
+     "name": "ask_agg_25_avg",
+     "description": "Average total ask quantity across the top 25 levels in the interval"
+    },
+    {
+     "name": "bid_agg_5_avg",
+     "description": "Average total bid quantity across the top 5 levels in the interval"
+    },
+    {
+     "name": "bid_agg_10_avg",
+     "description": "Average total bid quantity across the top 10 levels in the interval"
+    },
+    {
+     "name": "bid_agg_20_avg",
+     "description": "Average total bid quantity across the top 20 levels in the interval"
+    },
+    {
+     "name": "bid_agg_25_avg",
+     "description": "Average total bid quantity across the top 25 levels in the interval"
+    }
+   ]
+  }
+ ]
+}

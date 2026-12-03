@@ -1,0 +1,16 @@
+{
+ "contracts": 559,
+ "first_of_month": 555,
+ "first_bar": {
+  "ARB": "2023-05-01",
+  "1000PEPE": "2023-09-01"
+ },
+ "delisted_in_sample": 110,
+ "y_clip_share_1d": 0.007660055200157977,
+ "half_spread_bps_median": 1.1233359575271606,
+ "half_spread_bps_p75": 2.081984758377075,
+ "sigma_median": 0.05813733576023848,
+ "universe_rows": 221738,
+ "days": 2374,
+ "first_full_100": "2021-06-01"
+}

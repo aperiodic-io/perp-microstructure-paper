@@ -1,0 +1,86 @@
+% jfstyle.sty -- manuscript layout after The Journal of Finance Style Guidelines (February 2017,
+% afajof.org): double-spaced 12-point text, an abstract of at most 100 words on the title page,
+% an introduction that is neither numbered nor titled, sections numbered I, II, III, subsections
+% lettered A, B, C and A.1, A.2, tables numbered I, II, III with a title and a descriptive legend,
+% figures numbered 1, 2, 3, citations as Tufano (1996) or (Tufano (1996)), and references on a
+% separate page in the journal's format. Appendix tables are numbered AI, AII.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{jfstyle}[2026/12/02]
+
+\RequirePackage[letterpaper,margin=1in]{geometry}
+\RequirePackage[T1]{fontenc}
+\RequirePackage{mathptmx}
+\RequirePackage{setspace}
+\RequirePackage{titlesec}
+\RequirePackage{amsmath}
+\RequirePackage{booktabs}
+\RequirePackage{array}
+\RequirePackage{longtable}
+\RequirePackage{graphicx}
+\RequirePackage{xcolor}
+\RequirePackage[authoryear]{natbib}
+\RequirePackage{caption}
+\RequirePackage[bottom]{footmisc}
+\RequirePackage[hidelinks]{hyperref}
+
+\doublespacing
+\setlength{\parindent}{0.5in}
+\setlength{\footnotesep}{14pt}
+
+% Citations: Tufano (1996), and (Tufano (1996)) for a parenthetical one.
+\setcitestyle{round,citesep={,},aysep={},yysep={,}}
+\newcommand{\pcite}[1]{(\citet{#1})}
+\newcommand{\pcitep}[2]{(#1 \citet{#2})}
+
+% Sections: I. Title, A. Title, A.1. Title.
+\renewcommand{\thesection}{\Roman{section}}
+\renewcommand{\thesubsection}{\Alph{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\titleformat{\section}{\normalfont\bfseries\centering}{\thesection.}{0.6em}{}
+\titleformat{\subsection}{\normalfont\itshape}{\thesubsection.}{0.5em}{}
+\titleformat{\subsubsection}{\normalfont\itshape\centering}{\thesubsubsection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{18pt}{6pt}
+\titlespacing*{\subsection}{0pt}{12pt}{4pt}
+\titlespacing*{\subsubsection}{0pt}{10pt}{2pt}
+
+% Tables: "Table I" on its own line, the title below it, then the legend above the table.
+\renewcommand{\thetable}{\Roman{table}}
+\captionsetup[table]{labelsep=newline,justification=centering,font={normalsize},
+  labelfont={normalfont},textfont={bf},skip=4pt}
+\captionsetup[figure]{labelsep=period,justification=centering,font={normalsize},
+  labelfont={normalfont},textfont={bf},skip=6pt}
+
+% The legend that describes a table or a figure.
+\newenvironment{legend}{\par\begin{singlespace}\small\noindent\ignorespaces}%
+  {\par\end{singlespace}\vspace{6pt}}
+
+% Title page abstract: at most 100 words, slightly indented, justified.
+\newenvironment{jfabstract}{\begin{center}ABSTRACT\end{center}\vspace{-6pt}%
+  \begin{list}{}{\setlength{\leftmargin}{0.5in}\setlength{\rightmargin}{0.5in}}\item\relax}%
+  {\end{list}}
+
+% Appendix: lettered, with tables AI, AII and equations A1, A2.
+\newcommand{\jfappendix}[1]{%
+  \setcounter{table}{0}\setcounter{figure}{0}\setcounter{equation}{0}%
+  \renewcommand{\thetable}{#1\Roman{table}}%
+  \renewcommand{\thefigure}{#1\arabic{figure}}%
+  \renewcommand{\theequation}{#1\arabic{equation}}}
+
+% References: separate page, hanging indent.
+\setlength{\bibsep}{0pt}
+\setlength{\bibhang}{0.5in}
+\renewcommand{\refname}{\normalfont\bfseries REFERENCES}
+
+% Float pages start at the top.
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{18pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+
+% Table bodies written by code: the primitive \input, so a body can end a tabular row.
+\makeatletter
+\newcommand{\tabinput}[1]{\@@input #1 }
+\makeatother
+
+\endinput

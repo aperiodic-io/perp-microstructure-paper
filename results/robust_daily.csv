@@ -1,0 +1,254 @@
+check,column,h,target,spec,b,t,n
+funding,basis:basis_mean,1,vs,price,0.0234563,2.57903,200637
+funding,basis:basis_mean,1,vs,funding,0.0191264,2.11493,200637
+funding,basis:basis_mean,1,res,price,0.020593,3.21338,198366
+funding,basis:basis_mean,1,res,funding,0.0174485,2.74692,198366
+funding,basis:basis_mean,5,vs,price,0.0468216,2.52785,200124
+funding,basis:basis_mean,5,vs,funding,0.03934,2.14151,200124
+funding,basis:basis_mean,5,res,price,0.036022,2.89286,197857
+funding,basis:basis_mean,5,res,funding,0.0308655,2.507,197857
+funding,basis:basis_mean,10,vs,price,0.0673538,2.84228,199487
+funding,basis:basis_mean,10,vs,funding,0.0583533,2.48986,199487
+funding,basis:basis_mean,10,res,price,0.0509846,3.23044,197225
+funding,basis:basis_mean,10,res,funding,0.0448138,2.8703,197225
+funding,basis:basis_mean,20,vs,price,0.0798302,2.8238,198232
+funding,basis:basis_mean,20,vs,funding,0.0697929,2.4989,198232
+funding,basis:basis_mean,20,res,price,0.0655538,3.74493,195980
+funding,basis:basis_mean,20,res,funding,0.0588941,3.38887,195980
+funding,basis:mark_price_spread_mean,1,vs,price,-0.0285177,-3.15828,202768
+funding,basis:mark_price_spread_mean,1,vs,funding,-0.0256578,-2.85134,202768
+funding,basis:mark_price_spread_mean,1,res,price,-0.0198472,-3.19254,200397
+funding,basis:mark_price_spread_mean,1,res,funding,-0.0178155,-2.88568,200397
+funding,basis:mark_price_spread_mean,5,vs,price,-0.0584105,-3.21297,202255
+funding,basis:mark_price_spread_mean,5,vs,funding,-0.0531857,-2.94309,202255
+funding,basis:mark_price_spread_mean,5,res,price,-0.0392258,-3.11168,199888
+funding,basis:mark_price_spread_mean,5,res,funding,-0.0357439,-2.86188,199888
+funding,basis:mark_price_spread_mean,10,vs,price,-0.07919,-3.24806,201618
+funding,basis:mark_price_spread_mean,10,vs,funding,-0.0726905,-3.00859,201618
+funding,basis:mark_price_spread_mean,10,res,price,-0.0538366,-3.36432,199256
+funding,basis:mark_price_spread_mean,10,res,funding,-0.0495312,-3.12488,199256
+funding,basis:mark_price_spread_mean,20,vs,price,-0.0884765,-2.93987,200363
+funding,basis:mark_price_spread_mean,20,vs,funding,-0.0811912,-2.73399,200363
+funding,basis:mark_price_spread_mean,20,res,price,-0.0701662,-3.72736,198011
+funding,basis:mark_price_spread_mean,20,res,funding,-0.0655504,-3.51665,198011
+funding,basis:basis_bps,1,vs,price,0.00605803,0.721737,200637
+funding,basis:basis_bps,1,vs,funding,0.00276468,0.330021,200637
+funding,basis:basis_bps,1,res,price,0.00321047,0.562941,198366
+funding,basis:basis_bps,1,res,funding,0.0007366,0.129812,198366
+funding,basis:basis_bps,5,vs,price,0.0260028,1.69117,200124
+funding,basis:basis_bps,5,vs,funding,0.0205526,1.34688,200124
+funding,basis:basis_bps,5,res,price,0.0129797,1.26161,197857
+funding,basis:basis_bps,5,res,funding,0.00924014,0.906727,197857
+funding,basis:basis_bps,10,vs,price,0.0418682,2.00983,199487
+funding,basis:basis_bps,10,vs,funding,0.0354963,1.72591,199487
+funding,basis:basis_bps,10,res,price,0.0240122,1.85135,197225
+funding,basis:basis_bps,10,res,funding,0.0197577,1.54193,197225
+funding,basis:basis_bps,20,vs,price,0.0483688,1.81239,198232
+funding,basis:basis_bps,20,vs,funding,0.0414605,1.57964,198232
+funding,basis:basis_bps,20,res,price,0.0335388,2.12531,195980
+funding,basis:basis_bps,20,res,funding,0.0292742,1.88041,195980
+funding,open_interest:open_interest,1,vs,price,-0.0228618,-3.33669,203347
+funding,open_interest:open_interest,1,vs,funding,-0.0226059,-3.31393,203347
+funding,open_interest:open_interest,1,res,price,-0.0184421,-3.92498,200984
+funding,open_interest:open_interest,1,res,funding,-0.0180946,-3.86404,200984
+funding,open_interest:open_interest,5,vs,price,-0.0284528,-2.23384,202834
+funding,open_interest:open_interest,5,vs,funding,-0.0278975,-2.20761,202834
+funding,open_interest:open_interest,5,res,price,-0.0231349,-2.98916,200475
+funding,open_interest:open_interest,5,res,funding,-0.0225078,-2.92456,200475
+funding,open_interest:open_interest,10,vs,price,-0.0254884,-1.47344,202197
+funding,open_interest:open_interest,10,vs,funding,-0.0248809,-1.45257,202197
+funding,open_interest:open_interest,10,res,price,-0.0251179,-2.46137,199843
+funding,open_interest:open_interest,10,res,funding,-0.0244523,-2.40365,199843
+funding,open_interest:open_interest,20,vs,price,-0.0232754,-1.06477,200942
+funding,open_interest:open_interest,20,vs,funding,-0.0223518,-1.03369,200942
+funding,open_interest:open_interest,20,res,price,-0.036059,-2.69636,198598
+funding,open_interest:open_interest,20,res,funding,-0.0351427,-2.62882,198598
+funding,open_interest:open_interest_notional,1,vs,price,-0.027007,-2.53917,203346
+funding,open_interest:open_interest_notional,1,vs,funding,-0.0269575,-2.54834,203346
+funding,open_interest:open_interest_notional,1,res,price,-0.0236184,-3.10388,200983
+funding,open_interest:open_interest_notional,1,res,funding,-0.0232364,-3.06867,200983
+funding,open_interest:open_interest_notional,5,vs,price,-0.0262442,-1.3311,202833
+funding,open_interest:open_interest_notional,5,vs,funding,-0.0263057,-1.34678,202833
+funding,open_interest:open_interest_notional,5,res,price,-0.0318886,-2.54683,200474
+funding,open_interest:open_interest_notional,5,res,funding,-0.0314027,-2.53197,200474
+funding,open_interest:open_interest_notional,10,vs,price,-0.0252607,-0.930512,202196
+funding,open_interest:open_interest_notional,10,vs,funding,-0.0257044,-0.956518,202196
+funding,open_interest:open_interest_notional,10,res,price,-0.0410679,-2.55905,199842
+funding,open_interest:open_interest_notional,10,res,funding,-0.0408426,-2.5664,199842
+funding,open_interest:open_interest_notional,20,vs,price,-0.03704,-1.12086,200941
+funding,open_interest:open_interest_notional,20,vs,funding,-0.0374889,-1.14297,200941
+funding,open_interest:open_interest_notional,20,res,price,-0.0679758,-3.47765,198597
+funding,open_interest:open_interest_notional,20,res,funding,-0.0676141,-3.46529,198597
+funding,run_structure:sell_run_max_len,1,vs,price,-0.0215166,-3.48938,205724
+funding,run_structure:sell_run_max_len,1,vs,funding,-0.0209185,-3.40674,205724
+funding,run_structure:sell_run_max_len,1,res,price,-0.0185231,-4.38946,203351
+funding,run_structure:sell_run_max_len,1,res,funding,-0.0180008,-4.29684,203351
+funding,run_structure:sell_run_max_len,5,vs,price,-0.0259217,-2.84907,205211
+funding,run_structure:sell_run_max_len,5,vs,funding,-0.0249716,-2.7611,205211
+funding,run_structure:sell_run_max_len,5,res,price,-0.0231352,-3.99838,202842
+funding,run_structure:sell_run_max_len,5,res,funding,-0.0223728,-3.89313,202842
+funding,run_structure:sell_run_max_len,10,vs,price,-0.025914,-2.32245,204574
+funding,run_structure:sell_run_max_len,10,vs,funding,-0.0248671,-2.24673,204574
+funding,run_structure:sell_run_max_len,10,res,price,-0.0270347,-4.02523,202210
+funding,run_structure:sell_run_max_len,10,res,funding,-0.0262466,-3.94743,202210
+funding,run_structure:sell_run_max_len,20,vs,price,-0.0197811,-1.53569,203319
+funding,run_structure:sell_run_max_len,20,vs,funding,-0.0182769,-1.43895,203319
+funding,run_structure:sell_run_max_len,20,res,price,-0.0313549,-4.0019,200965
+funding,run_structure:sell_run_max_len,20,res,funding,-0.0302489,-3.91753,200965
+funding,run_structure:buy_run_max_len,1,vs,price,-0.0156288,-2.71926,205724
+funding,run_structure:buy_run_max_len,1,vs,funding,-0.0150304,-2.62768,205724
+funding,run_structure:buy_run_max_len,1,res,price,-0.0158952,-3.75376,203351
+funding,run_structure:buy_run_max_len,1,res,funding,-0.0154894,-3.6768,203351
+funding,run_structure:buy_run_max_len,5,vs,price,-0.0146212,-1.77876,205211
+funding,run_structure:buy_run_max_len,5,vs,funding,-0.0135439,-1.65954,205211
+funding,run_structure:buy_run_max_len,5,res,price,-0.0219437,-3.78803,202842
+funding,run_structure:buy_run_max_len,5,res,funding,-0.0211629,-3.66934,202842
+funding,run_structure:buy_run_max_len,10,vs,price,-0.0162961,-1.56848,204574
+funding,run_structure:buy_run_max_len,10,vs,funding,-0.0150975,-1.46166,204574
+funding,run_structure:buy_run_max_len,10,res,price,-0.0248649,-3.91754,202210
+funding,run_structure:buy_run_max_len,10,res,funding,-0.0239179,-3.77169,202210
+funding,run_structure:buy_run_max_len,20,vs,price,-0.0124181,-1.03539,203319
+funding,run_structure:buy_run_max_len,20,vs,funding,-0.0109552,-0.923246,203319
+funding,run_structure:buy_run_max_len,20,res,price,-0.0326184,-4.23161,200965
+funding,run_structure:buy_run_max_len,20,res,funding,-0.0314705,-4.11025,200965
+funding,funding:funding_rate,1,vs,price,0.00265683,0.290088,202817
+funding,funding:funding_rate,1,vs,funding,-0.002865,-0.316576,202817
+funding,funding:funding_rate,1,res,price,0.00484959,0.72435,200446
+funding,funding:funding_rate,1,res,funding,0.00043125,0.0650024,200446
+funding,funding:funding_rate,5,vs,price,0.01264,0.816937,202306
+funding,funding:funding_rate,5,vs,funding,0.00411387,0.27158,202306
+funding,funding:funding_rate,5,res,price,0.00887703,0.927284,199939
+funding,funding:funding_rate,5,res,funding,0.00236359,0.25032,199939
+funding,funding:funding_rate,10,vs,price,0.0197866,1.07321,201669
+funding,funding:funding_rate,10,vs,funding,0.010237,0.572783,201669
+funding,funding:funding_rate,10,res,price,0.0151805,1.29143,199307
+funding,funding:funding_rate,10,res,funding,0.00789519,0.686486,199307
+funding,funding:funding_rate,20,vs,price,0.020288,1.00854,200414
+funding,funding:funding_rate,20,vs,funding,0.0104128,0.530381,200414
+funding,funding:funding_rate,20,res,price,0.0186868,1.45938,198062
+funding,funding:funding_rate,20,res,funding,0.0112724,0.893336,198062
+ablation,run_structure:sell_run_max_len,1,res,none,-0.006924,-1.68702,209287
+ablation,run_structure:sell_run_max_len,1,res,only c_r1,-0.00690953,-1.66746,209287
+ablation,run_structure:sell_run_max_len,1,res,only c_r5,-0.00206524,-0.494272,209287
+ablation,run_structure:sell_run_max_len,1,res,only c_r20,-0.00693609,-1.86476,209287
+ablation,run_structure:sell_run_max_len,1,res,only c_r60,-0.00631709,-1.58222,203351
+ablation,run_structure:sell_run_max_len,1,res,only c_zp,-0.00797372,-2.14421,209287
+ablation,run_structure:sell_run_max_len,1,res,only c_zdv,-0.0186327,-3.80795,209287
+ablation,run_structure:sell_run_max_len,1,res,only c_zvol,-0.0095238,-2.19418,206267
+ablation,run_structure:sell_run_max_len,1,res,all,-0.0185231,-4.38946,203351
+ablation,run_structure:sell_run_max_len,1,res,all but c_r1,-0.0174494,-3.98873,203351
+ablation,run_structure:sell_run_max_len,1,res,all but c_r5,-0.0199627,-4.66302,203351
+ablation,run_structure:sell_run_max_len,1,res,all but c_r20,-0.0186633,-4.39673,203351
+ablation,run_structure:sell_run_max_len,1,res,all but c_r60,-0.017983,-4.21697,206267
+ablation,run_structure:sell_run_max_len,1,res,all but c_zp,-0.0175969,-4.04105,203351
+ablation,run_structure:sell_run_max_len,1,res,all but c_zdv,-0.009909,-2.67163,203351
+ablation,run_structure:sell_run_max_len,1,res,all but c_zvol,-0.0186398,-4.4075,203351
+ablation,run_structure:sell_run_max_len,5,res,none,-0.00014079,-0.0191359,208778
+ablation,run_structure:sell_run_max_len,5,res,only c_r1,-0.000121917,-0.0164757,208778
+ablation,run_structure:sell_run_max_len,5,res,only c_r5,0.00333518,0.485621,208778
+ablation,run_structure:sell_run_max_len,5,res,only c_r20,-0.00388219,-0.675761,208778
+ablation,run_structure:sell_run_max_len,5,res,only c_r60,-0.000244549,-0.0332865,202842
+ablation,run_structure:sell_run_max_len,5,res,only c_zp,-0.00642454,-1.06045,208778
+ablation,run_structure:sell_run_max_len,5,res,only c_zdv,-0.0205195,-3.04098,208778
+ablation,run_structure:sell_run_max_len,5,res,only c_zvol,-0.00505483,-0.661437,205758
+ablation,run_structure:sell_run_max_len,5,res,all,-0.0231352,-3.99838,202842
+ablation,run_structure:sell_run_max_len,5,res,all but c_r1,-0.020752,-3.60646,202842
+ablation,run_structure:sell_run_max_len,5,res,all but c_r5,-0.0245558,-4.33707,202842
+ablation,run_structure:sell_run_max_len,5,res,all but c_r20,-0.0233597,-3.98469,202842
+ablation,run_structure:sell_run_max_len,5,res,all but c_r60,-0.0219906,-3.63172,205758
+ablation,run_structure:sell_run_max_len,5,res,all but c_zp,-0.0212416,-3.5085,202842
+ablation,run_structure:sell_run_max_len,5,res,all but c_zdv,-0.011941,-2.05268,202842
+ablation,run_structure:sell_run_max_len,5,res,all but c_zvol,-0.0233991,-4.03264,202842
+ablation,run_structure:sell_run_max_len,20,res,none,0.00704128,0.679697,206892
+ablation,run_structure:sell_run_max_len,20,res,only c_r1,0.00704017,0.68013,206892
+ablation,run_structure:sell_run_max_len,20,res,only c_r5,0.00439478,0.507567,206892
+ablation,run_structure:sell_run_max_len,20,res,only c_r20,-0.00509837,-0.657263,206892
+ablation,run_structure:sell_run_max_len,20,res,only c_r60,0.00448302,0.427336,200965
+ablation,run_structure:sell_run_max_len,20,res,only c_zp,-0.00432394,-0.549608,206892
+ablation,run_structure:sell_run_max_len,20,res,only c_zdv,-0.0287619,-3.16407,206892
+ablation,run_structure:sell_run_max_len,20,res,only c_zvol,-0.00253388,-0.212135,203881
+ablation,run_structure:sell_run_max_len,20,res,all,-0.0313549,-4.0019,200965
+ablation,run_structure:sell_run_max_len,20,res,all but c_r1,-0.030437,-3.89783,200965
+ablation,run_structure:sell_run_max_len,20,res,all but c_r5,-0.0317123,-4.04652,200965
+ablation,run_structure:sell_run_max_len,20,res,all but c_r20,-0.0308594,-3.89093,200965
+ablation,run_structure:sell_run_max_len,20,res,all but c_r60,-0.0301976,-3.62601,203881
+ablation,run_structure:sell_run_max_len,20,res,all but c_zp,-0.0308585,-3.84644,200965
+ablation,run_structure:sell_run_max_len,20,res,all but c_zdv,-0.0151484,-1.92201,200965
+ablation,run_structure:sell_run_max_len,20,res,all but c_zvol,-0.0319917,-4.07902,200965
+ablation,run_structure:buy_run_max_len,1,res,none,-0.00733899,-1.98075,209287
+ablation,run_structure:buy_run_max_len,1,res,only c_r1,-0.00525688,-1.41907,209287
+ablation,run_structure:buy_run_max_len,1,res,only c_r5,-0.00161818,-0.426006,209287
+ablation,run_structure:buy_run_max_len,1,res,only c_r20,-0.00732384,-2.04132,209287
+ablation,run_structure:buy_run_max_len,1,res,only c_r60,-0.00706558,-1.99309,203351
+ablation,run_structure:buy_run_max_len,1,res,only c_zp,-0.00831105,-2.40669,209287
+ablation,run_structure:buy_run_max_len,1,res,only c_zdv,-0.0186185,-4.01906,209287
+ablation,run_structure:buy_run_max_len,1,res,only c_zvol,-0.0100935,-2.63253,206267
+ablation,run_structure:buy_run_max_len,1,res,all,-0.0158952,-3.75376,203351
+ablation,run_structure:buy_run_max_len,1,res,all but c_r1,-0.0161622,-3.81713,203351
+ablation,run_structure:buy_run_max_len,1,res,all but c_r5,-0.0171701,-4.02726,203351
+ablation,run_structure:buy_run_max_len,1,res,all but c_r20,-0.0159812,-3.77684,203351
+ablation,run_structure:buy_run_max_len,1,res,all but c_r60,-0.0151185,-3.58498,206267
+ablation,run_structure:buy_run_max_len,1,res,all but c_zp,-0.0153003,-3.5526,203351
+ablation,run_structure:buy_run_max_len,1,res,all but c_zdv,-0.00800008,-2.12334,203351
+ablation,run_structure:buy_run_max_len,1,res,all but c_zvol,-0.0159648,-3.76765,203351
+ablation,run_structure:buy_run_max_len,5,res,none,-0.00309332,-0.452269,208778
+ablation,run_structure:buy_run_max_len,5,res,only c_r1,-0.000358647,-0.0544962,208778
+ablation,run_structure:buy_run_max_len,5,res,only c_r5,0.000775661,0.12887,208778
+ablation,run_structure:buy_run_max_len,5,res,only c_r20,-0.00701164,-1.33992,208778
+ablation,run_structure:buy_run_max_len,5,res,only c_r60,-0.00355299,-0.565824,202842
+ablation,run_structure:buy_run_max_len,5,res,only c_zp,-0.00950438,-1.88274,208778
+ablation,run_structure:buy_run_max_len,5,res,only c_zdv,-0.0239508,-3.66515,208778
+ablation,run_structure:buy_run_max_len,5,res,only c_zvol,-0.00805376,-1.14993,205758
+ablation,run_structure:buy_run_max_len,5,res,all,-0.0219437,-3.78803,202842
+ablation,run_structure:buy_run_max_len,5,res,all but c_r1,-0.0227847,-3.91451,202842
+ablation,run_structure:buy_run_max_len,5,res,all but c_r5,-0.0232027,-4.04963,202842
+ablation,run_structure:buy_run_max_len,5,res,all but c_r20,-0.022078,-3.80199,202842
+ablation,run_structure:buy_run_max_len,5,res,all but c_r60,-0.0204171,-3.49478,205758
+ablation,run_structure:buy_run_max_len,5,res,all but c_zp,-0.0207016,-3.49056,202842
+ablation,run_structure:buy_run_max_len,5,res,all but c_zdv,-0.011286,-2.13063,202842
+ablation,run_structure:buy_run_max_len,5,res,all but c_zvol,-0.0220985,-3.80645,202842
+ablation,run_structure:buy_run_max_len,20,res,none,0.00487728,0.49483,206892
+ablation,run_structure:buy_run_max_len,20,res,only c_r1,0.00465747,0.502871,206892
+ablation,run_structure:buy_run_max_len,20,res,only c_r5,0.00154208,0.196759,206892
+ablation,run_structure:buy_run_max_len,20,res,only c_r20,-0.00690814,-0.888651,206892
+ablation,run_structure:buy_run_max_len,20,res,only c_r60,0.00190197,0.196594,200965
+ablation,run_structure:buy_run_max_len,20,res,only c_zp,-0.00630485,-0.848232,206892
+ablation,run_structure:buy_run_max_len,20,res,only c_zdv,-0.030618,-3.50911,206892
+ablation,run_structure:buy_run_max_len,20,res,only c_zvol,-0.00452566,-0.409333,203881
+ablation,run_structure:buy_run_max_len,20,res,all,-0.0326184,-4.23161,200965
+ablation,run_structure:buy_run_max_len,20,res,all but c_r1,-0.0325926,-4.25454,200965
+ablation,run_structure:buy_run_max_len,20,res,all but c_r5,-0.0329415,-4.27193,200965
+ablation,run_structure:buy_run_max_len,20,res,all but c_r20,-0.0323451,-4.20399,200965
+ablation,run_structure:buy_run_max_len,20,res,all but c_r60,-0.0306533,-3.80066,203881
+ablation,run_structure:buy_run_max_len,20,res,all but c_zp,-0.0323201,-4.11383,200965
+ablation,run_structure:buy_run_max_len,20,res,all but c_zdv,-0.0166566,-2.32645,200965
+ablation,run_structure:buy_run_max_len,20,res,all but c_zvol,-0.0329945,-4.27818,200965
+control_as_signal,c_r1,1,res,none,-0.0130232,-1.61001,209287
+control_as_signal,c_r1,5,res,none,-0.0169103,-1.77096,208778
+control_as_signal,c_r1,20,res,none,0.00238699,0.254873,206892
+control_as_signal,c_r5,1,res,none,-0.0195061,-2.12575,209287
+control_as_signal,c_r5,5,res,none,-0.0126621,-0.820874,208778
+control_as_signal,c_r5,20,res,none,0.0121457,0.672993,206892
+control_as_signal,c_r20,1,res,none,-0.00259913,-0.289495,209287
+control_as_signal,c_r20,5,res,none,0.00955038,0.552934,208778
+control_as_signal,c_r20,20,res,none,0.0337613,1.48076,206892
+control_as_signal,c_r60,1,res,none,-0.00357247,-0.400665,203351
+control_as_signal,c_r60,5,res,none,0.000542454,0.0290876,202842
+control_as_signal,c_r60,20,res,none,0.00782839,0.253218,200965
+control_as_signal,c_zp,1,res,none,-0.000328443,-0.0534818,209287
+control_as_signal,c_zp,5,res,none,0.0102115,0.851825,208778
+control_as_signal,c_zp,20,res,none,0.0207071,1.17947,206892
+control_as_signal,c_zdv,1,res,none,0.00917604,1.7042,209287
+control_as_signal,c_zdv,5,res,none,0.0221456,2.40987,208778
+control_as_signal,c_zdv,20,res,none,0.0427122,3.05692,206892
+control_as_signal,c_zvol,1,res,none,0.00954353,2.0203,206267
+control_as_signal,c_zvol,5,res,none,0.019254,1.9785,205758
+control_as_signal,c_zvol,20,res,none,0.0370391,1.97084,203881
+basis_dollars,basis:basis_mean,10,res,controls,0.0509846,3.23044,197225
+basis_dollars,basis:basis_mean,10,res,controls+bps,0.055078,3.74386,197225
+basis_dollars,basis:basis_mean,10,res,controls+bps+bps*zp,0.0497999,3.4986,197225
+basis_dollars,basis:basis_mean,20,res,controls,0.0655538,3.74493,195980
+basis_dollars,basis:basis_mean,20,res,controls+bps,0.0690072,4.36318,195980
+basis_dollars,basis:basis_mean,20,res,controls+bps+bps*zp,0.0631781,4.06617,195980
+basis_corr,basis_mean~basis_bps,0,,,0.594785,,0
+basis_corr,basis_mean~c_zp,0,,,0.252222,,0

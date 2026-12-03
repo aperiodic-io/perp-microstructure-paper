@@ -1,0 +1,222 @@
+\begin{singlespace}\footnotesize
+\begin{longtable}{@{}p{1.55in}p{3.85in}r@{}}
+\caption{Signal Columns}\label{tab:columns}\\
+\multicolumn{3}{p{6.3in}}{\small This table lists the columns tested, grouped by dataset, with the definition from the \textit{Aperiodic} catalog and the within-contract elasticity $e_P$ of the column to the price, holding dollar volume fixed (equation (\ref{eq:elast})). A dagger marks a definition that we have corrected because the data contradict the catalog's wording (Appendix A).}\\[4pt]
+\toprule Column & Definition & $e_P$ \\ \midrule \endfirsthead
+\toprule Column & Definition & $e_P$ \\ \midrule \endhead
+\bottomrule \endfoot
+\multicolumn{3}{l}{\textit{Basis}}\\
+\texttt{basis} & Last mark price minus index price in the interval & +0.74 \\
+\texttt{basis\_\allowbreak{}bps} & Last mark-versus-index spread in basis points of the index price & $-$0.26 \\
+\texttt{mark\_\allowbreak{}price\_\allowbreak{}spread} & Last mark price minus last traded price in the interval & +0.82 \\
+\texttt{mark\_\allowbreak{}price\_\allowbreak{}spread\_\allowbreak{}bps} & Last mark-versus-last-price spread in basis points of the last price & $-$0.18 \\
+\texttt{basis\_\allowbreak{}mean} & Average mark price minus index price in the interval & +0.85 \\
+\texttt{basis\_\allowbreak{}bps\_\allowbreak{}std} & Standard deviation of the mark-versus-index spread in basis points & $-$0.25 \\
+\texttt{mark\_\allowbreak{}price\_\allowbreak{}spread\_\allowbreak{}mean} & Average mark price minus last traded price in the interval & +0.77 \\
+\texttt{mark\_\allowbreak{}price\_\allowbreak{}spread\_\allowbreak{}bps\_\allowbreak{}std} & Standard deviation of the mark-versus-last-price spread in basis points & $-$0.23 \\
+\multicolumn{3}{l}{\textit{Mark and index price}}\\
+\texttt{last\_\allowbreak{}price\_\allowbreak{}pct\_\allowbreak{}change} & Percentage change from the first last price to the final last price in the interval & $-$0.19 \\
+\texttt{index\_\allowbreak{}price\_\allowbreak{}pct\_\allowbreak{}change} & Percentage change from the first index price to the final index price in the interval & $-$0.19 \\
+\texttt{mark\_\allowbreak{}price\_\allowbreak{}pct\_\allowbreak{}change} & Percentage change from the first mark price to the final mark price in the interval & $-$0.19 \\
+\texttt{mark\_\allowbreak{}index\_\allowbreak{}pct\_\allowbreak{}change\_\allowbreak{}ratio} & Mark-price return divided by index-price return over the interval & +0.00 \\
+\texttt{mark\_\allowbreak{}last\_\allowbreak{}pct\_\allowbreak{}change\_\allowbreak{}ratio} & Mark-price return divided by last-price return over the interval & +0.00 \\
+\texttt{index\_\allowbreak{}last\_\allowbreak{}pct\_\allowbreak{}change\_\allowbreak{}ratio} & Index-price return divided by last-price return over the interval & +0.00 \\
+\multicolumn{3}{l}{\textit{Flow}}\\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}volume} & Total buy-side traded notional in the interval$^\dagger$ & +0.00 \\
+\texttt{taker\_\allowbreak{}sell\_\allowbreak{}volume} & Total sell-side traded notional in the interval$^\dagger$ & +0.02 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}count} & Number of buy-side trades in the interval & $-$0.11 \\
+\texttt{taker\_\allowbreak{}sell\_\allowbreak{}count} & Number of sell-side trades in the interval & $-$0.09 \\
+\texttt{volume\_\allowbreak{}delta} & Buy-side traded quantity minus sell-side traded quantity & $-$0.72 \\
+\texttt{volume\_\allowbreak{}delta\_\allowbreak{}notional} & Buy-side traded notional minus sell-side traded notional & +0.28 \\
+\texttt{flow\_\allowbreak{}entropy} & Entropy of the buy-versus-sell quantity split in the interval & +0.00 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}sell\_\allowbreak{}ratio} & Buy-side traded quantity divided by sell-side traded quantity & $-$0.02 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}sell\_\allowbreak{}count\_\allowbreak{}ratio} & Buy-side trade count divided by sell-side trade count & $-$0.02 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}sell\_\allowbreak{}percentage} & Share of traded quantity that came from buy-side trades & $-$0.01 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}sell\_\allowbreak{}count\_\allowbreak{}percentage} & Share of trades that were buy-side trades & $-$0.01 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}small\_\allowbreak{}order\_\allowbreak{}volume} & Total buy-side notional from small trades under \$100 & $-$0.10 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}small\_\allowbreak{}order\_\allowbreak{}count} & Number of buy-side trades under \$100 & $-$0.14 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}medium\_\allowbreak{}order\_\allowbreak{}volume} & Total buy-side notional from medium trades from \$100 to under \$1,000 & $-$0.04 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}medium\_\allowbreak{}order\_\allowbreak{}count} & Number of buy-side trades from \$100 to under \$1,000 & $-$0.05 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}large\_\allowbreak{}order\_\allowbreak{}volume} & Total buy-side notional from large trades of at least \$1,000 & +0.09 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}large\_\allowbreak{}order\_\allowbreak{}count} & Number of buy-side trades of at least \$1,000 & +0.06 \\
+\texttt{taker\_\allowbreak{}sell\_\allowbreak{}small\_\allowbreak{}order\_\allowbreak{}volume} & Total sell-side notional from small trades under \$100 & $-$0.09 \\
+\texttt{taker\_\allowbreak{}sell\_\allowbreak{}small\_\allowbreak{}order\_\allowbreak{}count} & Number of sell-side trades under \$100 & $-$0.12 \\
+\texttt{taker\_\allowbreak{}sell\_\allowbreak{}medium\_\allowbreak{}order\_\allowbreak{}volume} & Total sell-side notional from medium trades from \$100 to under \$1,000 & $-$0.03 \\
+\texttt{taker\_\allowbreak{}sell\_\allowbreak{}medium\_\allowbreak{}order\_\allowbreak{}count} & Number of sell-side trades from \$100 to under \$1,000 & $-$0.05 \\
+\texttt{taker\_\allowbreak{}sell\_\allowbreak{}large\_\allowbreak{}order\_\allowbreak{}volume} & Total sell-side notional from large trades of at least \$1,000 & +0.11 \\
+\texttt{taker\_\allowbreak{}sell\_\allowbreak{}large\_\allowbreak{}order\_\allowbreak{}count} & Number of sell-side trades of at least \$1,000 & +0.08 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}small\_\allowbreak{}order\_\allowbreak{}percentage} & Share of buy-side traded notional in small trades$^\dagger$ & $-$0.09 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}medium\_\allowbreak{}order\_\allowbreak{}percentage} & Share of buy-side traded notional in medium trades$^\dagger$ & $-$0.04 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}large\_\allowbreak{}order\_\allowbreak{}percentage} & Share of buy-side traded notional in large trades$^\dagger$ & +0.09 \\
+\texttt{taker\_\allowbreak{}sell\_\allowbreak{}small\_\allowbreak{}order\_\allowbreak{}percentage} & Share of sell-side traded notional in small trades$^\dagger$ & $-$0.10 \\
+\texttt{taker\_\allowbreak{}sell\_\allowbreak{}medium\_\allowbreak{}order\_\allowbreak{}percentage} & Share of sell-side traded notional in medium trades$^\dagger$ & $-$0.05 \\
+\texttt{taker\_\allowbreak{}sell\_\allowbreak{}large\_\allowbreak{}order\_\allowbreak{}percentage} & Share of sell-side traded notional in large trades$^\dagger$ & +0.10 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}small\_\allowbreak{}order\_\allowbreak{}count\_\allowbreak{}percentage} & Share of buy-side trades that were small trades & $-$0.04 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}medium\_\allowbreak{}order\_\allowbreak{}count\_\allowbreak{}percentage} & Share of buy-side trades that were medium trades & +0.05 \\
+\texttt{taker\_\allowbreak{}buy\_\allowbreak{}large\_\allowbreak{}order\_\allowbreak{}count\_\allowbreak{}percentage} & Share of buy-side trades that were large trades & +0.17 \\
+\texttt{taker\_\allowbreak{}sell\_\allowbreak{}small\_\allowbreak{}order\_\allowbreak{}count\_\allowbreak{}percentage} & Share of sell-side trades that were small trades & $-$0.03 \\
+\texttt{taker\_\allowbreak{}sell\_\allowbreak{}medium\_\allowbreak{}order\_\allowbreak{}count\_\allowbreak{}percentage} & Share of sell-side trades that were medium trades & +0.05 \\
+\texttt{taker\_\allowbreak{}sell\_\allowbreak{}large\_\allowbreak{}order\_\allowbreak{}count\_\allowbreak{}percentage} & Share of sell-side trades that were large trades & +0.18 \\
+\multicolumn{3}{l}{\textit{Funding}}\\
+\texttt{funding\_\allowbreak{}rate} & Last funding rate observed in the interval & +0.03 \\
+\texttt{funding\_\allowbreak{}rate\_\allowbreak{}update\_\allowbreak{}frequency} & Average number of funding-rate updates per second in the interval & $-$0.20 \\
+\texttt{funding\_\allowbreak{}rate\_\allowbreak{}avg\_\allowbreak{}update\_\allowbreak{}interval} & Average seconds between funding-rate updates in the interval & +0.20 \\
+\multicolumn{3}{l}{\textit{Price impact}}\\
+\texttt{amihud\_\allowbreak{}like} & Absolute interval return divided by total traded notional & $-$0.20 \\
+\texttt{kyle\_\allowbreak{}like\_\allowbreak{}lambda} & Covariance of trade returns and signed trade size divided by signed-size variance & +0.65 \\
+\texttt{impact\_\allowbreak{}per\_\allowbreak{}notional} & Absolute interval return divided by absolute signed notional flow & $-$0.47 \\
+\texttt{large\_\allowbreak{}trade\_\allowbreak{}reversal} & Average five-trade-ahead return after trades in the top 10\% by notional & $-$0.11 \\
+\texttt{directional\_\allowbreak{}impact\_\allowbreak{}asymmetry} & Average buy-trade price impact minus average sell-trade price impact & $-$0.09 \\
+\multicolumn{3}{l}{\textit{Top-of-book imbalance}}\\
+\texttt{imbalance} & Last best-bid quantity minus best-ask quantity in the interval & $-$1.31 \\
+\texttt{imbalance\_\allowbreak{}avg} & Average best-bid quantity minus best-ask quantity in the interval & $-$1.14 \\
+\texttt{imbalance\_\allowbreak{}ratio} & Last normalized difference between best-bid and best-ask quantity & +0.10 \\
+\texttt{imbalance\_\allowbreak{}ratio\_\allowbreak{}avg} & Average normalized bid-ask quantity imbalance in the interval & +0.11 \\
+\texttt{bid\_\allowbreak{}percentage} & Last share of top-of-book quantity resting on the bid side & $-$0.04 \\
+\texttt{bid\_\allowbreak{}percentage\_\allowbreak{}avg} & Average share of top-of-book quantity on the bid side & +0.00 \\
+\texttt{ask\_\allowbreak{}percentage} & Last share of top-of-book quantity resting on the ask side & $-$0.07 \\
+\texttt{ask\_\allowbreak{}percentage\_\allowbreak{}avg} & Average share of top-of-book quantity on the ask side & +0.00 \\
+\texttt{bid\_\allowbreak{}ask\_\allowbreak{}ratio} & Last best-bid quantity divided by best-ask quantity & +0.03 \\
+\texttt{bid\_\allowbreak{}ask\_\allowbreak{}ratio\_\allowbreak{}avg} & Average best-bid quantity divided by best-ask quantity in the interval & +0.05 \\
+\multicolumn{3}{l}{\textit{Spread and depth}}\\
+\texttt{spread} & Last best ask price minus best bid price in the interval & +0.61 \\
+\texttt{spread\_\allowbreak{}bps} & Last bid-ask spread in basis points of the midprice & $-$0.39 \\
+\texttt{spread\_\allowbreak{}depth\_\allowbreak{}ratio} & Last bid-ask spread divided by total top-of-book quantity & +2.04 \\
+\texttt{total\_\allowbreak{}depth} & Last total top-of-book quantity across bid and ask & $-$1.42 \\
+\texttt{dollar\_\allowbreak{}depth\_\allowbreak{}bid} & Last bid-side top-of-book notional & $-$0.47 \\
+\texttt{dollar\_\allowbreak{}depth\_\allowbreak{}ask} & Last ask-side top-of-book notional & $-$0.50 \\
+\texttt{total\_\allowbreak{}dollar\_\allowbreak{}depth} & Last total top-of-book notional across bid and ask & $-$0.42 \\
+\texttt{spread\_\allowbreak{}avg} & Average bid-ask spread in the interval & +0.67 \\
+\texttt{spread\_\allowbreak{}bps\_\allowbreak{}avg} & Average bid-ask spread in basis points over the interval & $-$0.33 \\
+\texttt{spread\_\allowbreak{}depth\_\allowbreak{}ratio\_\allowbreak{}avg} & Average spread-to-depth ratio over the interval & +2.16 \\
+\texttt{total\_\allowbreak{}depth\_\allowbreak{}avg} & Average total top-of-book quantity across bid and ask in the interval & $-$1.33 \\
+\texttt{dollar\_\allowbreak{}depth\_\allowbreak{}bid\_\allowbreak{}avg} & Average bid-side top-of-book notional in the interval & $-$0.32 \\
+\texttt{dollar\_\allowbreak{}depth\_\allowbreak{}ask\_\allowbreak{}avg} & Average ask-side top-of-book notional in the interval & $-$0.34 \\
+\texttt{total\_\allowbreak{}dollar\_\allowbreak{}depth\_\allowbreak{}avg} & Average total top-of-book notional across bid and ask in the interval & $-$0.33 \\
+\multicolumn{3}{l}{\textit{Top of book}}\\
+\texttt{ask\_\allowbreak{}amount} & Last best ask quantity in the interval & $-$1.50 \\
+\texttt{bid\_\allowbreak{}amount} & Last best bid quantity in the interval & $-$1.47 \\
+\texttt{quote\_\allowbreak{}update\_\allowbreak{}frequency} & Number of top-of-book quote updates in the interval & +0.05 \\
+\texttt{avg\_\allowbreak{}update\_\allowbreak{}interval} & Average milliseconds between top-of-book quote updates & $-$0.05 \\
+\multicolumn{3}{l}{\textit{Order book imbalance}}\\
+\texttt{imbalance\_\allowbreak{}5} & Last top-5 bid quantity minus top-5 ask quantity & $-$1.26 \\
+\texttt{imbalance\_\allowbreak{}ratio\_\allowbreak{}5} & Last normalized difference between top-5 bid and ask quantity & +0.28 \\
+\texttt{bid\_\allowbreak{}ask\_\allowbreak{}ratio\_\allowbreak{}5} & Last top-5 bid quantity divided by top-5 ask quantity & +0.02 \\
+\texttt{imbalance\_\allowbreak{}5\_\allowbreak{}avg} & Average top-5 bid quantity minus top-5 ask quantity in the interval & $-$1.51 \\
+\texttt{imbalance\_\allowbreak{}ratio\_\allowbreak{}5\_\allowbreak{}avg} & Average normalized difference between top-5 bid and ask quantity in the interval & $-$0.07 \\
+\texttt{bid\_\allowbreak{}ask\_\allowbreak{}ratio\_\allowbreak{}5\_\allowbreak{}avg} & Average top-5 bid quantity divided by top-5 ask quantity in the interval & +0.18 \\
+\texttt{imbalance\_\allowbreak{}10} & Last top-10 bid quantity minus top-10 ask quantity & $-$1.24 \\
+\texttt{imbalance\_\allowbreak{}ratio\_\allowbreak{}10} & Last normalized difference between top-10 bid and ask quantity & +0.27 \\
+\texttt{bid\_\allowbreak{}ask\_\allowbreak{}ratio\_\allowbreak{}10} & Last top-10 bid quantity divided by top-10 ask quantity & +0.00 \\
+\texttt{imbalance\_\allowbreak{}10\_\allowbreak{}avg} & Average top-10 bid quantity minus top-10 ask quantity in the interval & $-$1.53 \\
+\texttt{imbalance\_\allowbreak{}ratio\_\allowbreak{}10\_\allowbreak{}avg} & Average normalized difference between top-10 bid and ask quantity in the interval & $-$0.08 \\
+\texttt{bid\_\allowbreak{}ask\_\allowbreak{}ratio\_\allowbreak{}10\_\allowbreak{}avg} & Average top-10 bid quantity divided by top-10 ask quantity in the interval & +0.08 \\
+\texttt{imbalance\_\allowbreak{}20} & Last top-20 bid quantity minus top-20 ask quantity & $-$1.26 \\
+\texttt{imbalance\_\allowbreak{}ratio\_\allowbreak{}20} & Last normalized difference between top-20 bid and ask quantity & +0.20 \\
+\texttt{bid\_\allowbreak{}ask\_\allowbreak{}ratio\_\allowbreak{}20} & Last top-20 bid quantity divided by top-20 ask quantity & $-$0.02 \\
+\texttt{imbalance\_\allowbreak{}20\_\allowbreak{}avg} & Average top-20 bid quantity minus top-20 ask quantity in the interval & $-$1.56 \\
+\texttt{imbalance\_\allowbreak{}ratio\_\allowbreak{}20\_\allowbreak{}avg} & Average normalized difference between top-20 bid and ask quantity in the interval & $-$0.14 \\
+\texttt{bid\_\allowbreak{}ask\_\allowbreak{}ratio\_\allowbreak{}20\_\allowbreak{}avg} & Average top-20 bid quantity divided by top-20 ask quantity in the interval & +0.02 \\
+\texttt{imbalance\_\allowbreak{}25} & Last top-25 bid quantity minus top-25 ask quantity & $-$1.27 \\
+\texttt{imbalance\_\allowbreak{}ratio\_\allowbreak{}25} & Last normalized difference between top-25 bid and ask quantity & +0.17 \\
+\texttt{bid\_\allowbreak{}ask\_\allowbreak{}ratio\_\allowbreak{}25} & Last top-25 bid quantity divided by top-25 ask quantity & $-$0.03 \\
+\texttt{imbalance\_\allowbreak{}25\_\allowbreak{}avg} & Average top-25 bid quantity minus top-25 ask quantity in the interval & $-$1.57 \\
+\texttt{imbalance\_\allowbreak{}ratio\_\allowbreak{}25\_\allowbreak{}avg} & Average normalized difference between top-25 bid and ask quantity in the interval & $-$0.17 \\
+\texttt{bid\_\allowbreak{}ask\_\allowbreak{}ratio\_\allowbreak{}25\_\allowbreak{}avg} & Average top-25 bid quantity divided by top-25 ask quantity in the interval & +0.00 \\
+\multicolumn{3}{l}{\textit{Order book depth}}\\
+\texttt{ask\_\allowbreak{}agg\_\allowbreak{}5} & Last total ask quantity across the top 5 levels & $-$1.59 \\
+\texttt{bid\_\allowbreak{}agg\_\allowbreak{}5} & Last total bid quantity across the top 5 levels & $-$1.57 \\
+\texttt{ask\_\allowbreak{}agg\_\allowbreak{}5\_\allowbreak{}avg} & Average total ask quantity across the top 5 levels in the interval & $-$1.55 \\
+\texttt{bid\_\allowbreak{}agg\_\allowbreak{}5\_\allowbreak{}avg} & Average total bid quantity across the top 5 levels in the interval & $-$1.53 \\
+\texttt{ask\_\allowbreak{}agg\_\allowbreak{}10} & Last total ask quantity across the top 10 levels & $-$1.53 \\
+\texttt{bid\_\allowbreak{}agg\_\allowbreak{}10} & Last total bid quantity across the top 10 levels & $-$1.53 \\
+\texttt{ask\_\allowbreak{}agg\_\allowbreak{}10\_\allowbreak{}avg} & Average total ask quantity across the top 10 levels in the interval & $-$1.50 \\
+\texttt{bid\_\allowbreak{}agg\_\allowbreak{}10\_\allowbreak{}avg} & Average total bid quantity across the top 10 levels in the interval & $-$1.51 \\
+\texttt{ask\_\allowbreak{}agg\_\allowbreak{}20} & Last total ask quantity across the top 20 levels & $-$1.45 \\
+\texttt{bid\_\allowbreak{}agg\_\allowbreak{}20} & Last total bid quantity across the top 20 levels & $-$1.47 \\
+\texttt{ask\_\allowbreak{}agg\_\allowbreak{}20\_\allowbreak{}avg} & Average total ask quantity across the top 20 levels in the interval & $-$1.42 \\
+\texttt{bid\_\allowbreak{}agg\_\allowbreak{}20\_\allowbreak{}avg} & Average total bid quantity across the top 20 levels in the interval & $-$1.45 \\
+\texttt{ask\_\allowbreak{}agg\_\allowbreak{}25} & Last total ask quantity across the top 25 levels & $-$1.43 \\
+\texttt{bid\_\allowbreak{}agg\_\allowbreak{}25} & Last total bid quantity across the top 25 levels & $-$1.46 \\
+\texttt{ask\_\allowbreak{}agg\_\allowbreak{}25\_\allowbreak{}avg} & Average total ask quantity across the top 25 levels in the interval & $-$1.40 \\
+\texttt{bid\_\allowbreak{}agg\_\allowbreak{}25\_\allowbreak{}avg} & Average total bid quantity across the top 25 levels in the interval & $-$1.43 \\
+\multicolumn{3}{l}{\textit{Open interest}}\\
+\texttt{open\_\allowbreak{}interest} & Last open interest value in the interval & $-$0.74 \\
+\texttt{open\_\allowbreak{}interest\_\allowbreak{}notional} & Last open interest in dollars (open interest times the mark price)$^\dagger$ & +0.26 \\
+\texttt{open\_\allowbreak{}interest\_\allowbreak{}pct\_\allowbreak{}change} & Percentage change in open interest from the first value to the last value in the interval & $-$0.28 \\
+\texttt{open\_\allowbreak{}interest\_\allowbreak{}volatility} & Standard deviation of tick-to-tick open-interest percentage changes in the interval & +0.00 \\
+\texttt{oi\_\allowbreak{}price\_\allowbreak{}change\_\allowbreak{}ratio} & Open-interest return divided by mark-price return over the interval & $-$0.09 \\
+\multicolumn{3}{l}{\textit{Price range}}\\
+\texttt{range\_\allowbreak{}bps} & High-low trade price range in basis points of the closing price & $-$0.17 \\
+\texttt{price\_\allowbreak{}range\_\allowbreak{}ratio} & Highest trade price divided by lowest trade price & $-$0.02 \\
+\multicolumn{3}{l}{\textit{Returns and volatility}}\\
+\texttt{logret\_\allowbreak{}var} & Variance of log returns within the interval & $-$0.44 \\
+\texttt{realized\_\allowbreak{}vol} & Square root of the sum of squared log returns in the interval & $-$0.27 \\
+\texttt{bipower\_\allowbreak{}variation} & Jump-robust volatility estimate built from adjacent absolute log returns & $-$0.48 \\
+\texttt{jump\_\allowbreak{}ratio} & Share of realized variance not explained by bipower variation & $-$0.06 \\
+\texttt{ret\_\allowbreak{}autocorr\_\allowbreak{}lag1} & Lag-one autocorrelation of log returns within the interval & $-$0.24 \\
+\texttt{trendiness} & Absolute net log return divided by total absolute log return & +0.09 \\
+\multicolumn{3}{l}{\textit{Trade runs}}\\
+\texttt{buy\_\allowbreak{}run\_\allowbreak{}max\_\allowbreak{}len} & Longest consecutive run of buy-side trades & $-$0.01 \\
+\texttt{sell\_\allowbreak{}run\_\allowbreak{}max\_\allowbreak{}len} & Longest consecutive run of sell-side trades & +0.00 \\
+\texttt{buy\_\allowbreak{}run\_\allowbreak{}mean\_\allowbreak{}len} & Average length of consecutive buy-side runs & $-$0.05 \\
+\texttt{sell\_\allowbreak{}run\_\allowbreak{}mean\_\allowbreak{}len} & Average length of consecutive sell-side runs & $-$0.03 \\
+\texttt{run\_\allowbreak{}imbalance} & Normalized difference between the longest buy run and longest sell run & +0.01 \\
+\texttt{flip\_\allowbreak{}rate} & Share of trades whose side flipped versus the previous trade & +0.04 \\
+\texttt{price\_\allowbreak{}change\_\allowbreak{}on\_\allowbreak{}flip} & Average absolute price change when trade direction flips & $-$0.32 \\
+\multicolumn{3}{l}{\textit{Slippage}}\\
+\texttt{slippage\_\allowbreak{}mean} & Average slippage in price units versus the prevailing quote & +0.98 \\
+\texttt{slippage\_\allowbreak{}bps\_\allowbreak{}mean} & Average slippage in basis points versus the prevailing quote & $-$0.02 \\
+\texttt{slippage\_\allowbreak{}bps\_\allowbreak{}std} & Standard deviation of slippage in basis points & $-$0.17 \\
+\texttt{slippage\_\allowbreak{}bps\_\allowbreak{}median} & Median slippage in basis points & $-$0.40 \\
+\texttt{slippage\_\allowbreak{}bps\_\allowbreak{}p95} & 95th percentile slippage in basis points & $-$0.14 \\
+\texttt{slippage\_\allowbreak{}bps\_\allowbreak{}vwap} & Trade-size-weighted average slippage in basis points & +0.01 \\
+\texttt{slippage\_\allowbreak{}bps\_\allowbreak{}buy\_\allowbreak{}mean} & Average slippage in basis points for buy-side trades & $-$0.01 \\
+\texttt{slippage\_\allowbreak{}bps\_\allowbreak{}sell\_\allowbreak{}mean} & Average slippage in basis points for sell-side trades & $-$0.02 \\
+\texttt{slippage\_\allowbreak{}bps\_\allowbreak{}buy\_\allowbreak{}sell\_\allowbreak{}ratio} & Buy-side average slippage divided by sell-side average slippage & +0.01 \\
+\texttt{slippage\_\allowbreak{}bps\_\allowbreak{}sell\_\allowbreak{}buy\_\allowbreak{}ratio} & Sell-side average slippage divided by buy-side average slippage & $-$0.01 \\
+\multicolumn{3}{l}{\textit{Trade size}}\\
+\texttt{small\_\allowbreak{}order\_\allowbreak{}volume} & Total traded notional from small trades under \$100 & $-$0.10 \\
+\texttt{small\_\allowbreak{}order\_\allowbreak{}count} & Number of trades under \$100 & $-$0.14 \\
+\texttt{medium\_\allowbreak{}order\_\allowbreak{}volume} & Total traded notional from medium trades from \$100 to under \$1,000 & $-$0.04 \\
+\texttt{medium\_\allowbreak{}order\_\allowbreak{}count} & Number of trades from \$100 to under \$1,000 & $-$0.06 \\
+\texttt{large\_\allowbreak{}order\_\allowbreak{}volume} & Total traded notional from large trades of at least \$1,000 & +0.09 \\
+\texttt{large\_\allowbreak{}order\_\allowbreak{}count} & Number of trades of at least \$1,000 & +0.07 \\
+\texttt{volume} & Total traded notional in the interval$^\dagger$ & +0.00 \\
+\texttt{n\_\allowbreak{}trades} & Number of trades in the interval & $-$0.11 \\
+\texttt{small\_\allowbreak{}order\_\allowbreak{}percentage} & Share of traded notional in small trades$^\dagger$ & $-$0.10 \\
+\texttt{medium\_\allowbreak{}order\_\allowbreak{}percentage} & Share of traded notional in medium trades$^\dagger$ & $-$0.04 \\
+\texttt{large\_\allowbreak{}order\_\allowbreak{}percentage} & Share of traded notional in large trades$^\dagger$ & +0.09 \\
+\texttt{small\_\allowbreak{}order\_\allowbreak{}count\_\allowbreak{}percentage} & Share of trades that were small trades & $-$0.04 \\
+\texttt{medium\_\allowbreak{}order\_\allowbreak{}count\_\allowbreak{}percentage} & Share of trades that were medium trades & +0.05 \\
+\texttt{large\_\allowbreak{}order\_\allowbreak{}count\_\allowbreak{}percentage} & Share of trades that were large trades & +0.17 \\
+\texttt{trade\_\allowbreak{}amount\_\allowbreak{}mean} & Average trade size, in dollars$^\dagger$ & +0.11 \\
+\texttt{trade\_\allowbreak{}amount\_\allowbreak{}median} & Median trade size, in dollars$^\dagger$ & +0.11 \\
+\texttt{trade\_\allowbreak{}amount\_\allowbreak{}std} & Standard deviation of trade size, in dollars$^\dagger$ & +0.11 \\
+\texttt{trade\_\allowbreak{}amount\_\allowbreak{}variance} & Variance of trade size, in dollars$^\dagger$ & +0.22 \\
+\texttt{trade\_\allowbreak{}amount\_\allowbreak{}skewness} & Skewness of the distribution of trade size in dollars$^\dagger$ & $-$0.04 \\
+\texttt{trade\_\allowbreak{}amount\_\allowbreak{}kurtosis} & Kurtosis of the distribution of trade size in dollars$^\dagger$ & $-$0.08 \\
+\texttt{trade\_\allowbreak{}amount\_\allowbreak{}min} & Smallest trade in the interval, in dollars$^\dagger$ & +0.99 \\
+\texttt{trade\_\allowbreak{}amount\_\allowbreak{}max} & Largest trade in the interval, in dollars$^\dagger$ & +0.06 \\
+\texttt{trade\_\allowbreak{}amount\_\allowbreak{}range\_\allowbreak{}ratio} & Largest trade divided by smallest trade, in dollars$^\dagger$ & $-$0.93 \\
+\texttt{trade\_\allowbreak{}amount\_\allowbreak{}cv} & Coefficient of variation of trade size in dollars$^\dagger$ & +0.00 \\
+\multicolumn{3}{l}{\textit{Upticks and downticks}}\\
+\texttt{uptick\_\allowbreak{}count} & Number of trades priced above the previous trade & +0.20 \\
+\texttt{downtick\_\allowbreak{}count} & Number of trades priced below the previous trade & +0.20 \\
+\texttt{unchanged\_\allowbreak{}count} & Number of trades priced the same as the previous trade & $-$0.27 \\
+\texttt{uptick\_\allowbreak{}volume} & Total traded quantity on upticks & $-$0.68 \\
+\texttt{downtick\_\allowbreak{}volume} & Total traded quantity on downticks & $-$0.66 \\
+\texttt{unchanged\_\allowbreak{}volume} & Total traded quantity on unchanged ticks & $-$1.14 \\
+\texttt{uptick\_\allowbreak{}downtick\_\allowbreak{}volume\_\allowbreak{}ratio} & Uptick traded quantity divided by downtick traded quantity & $-$0.01 \\
+\texttt{uptick\_\allowbreak{}downtick\_\allowbreak{}count\_\allowbreak{}ratio} & Uptick trade count divided by downtick trade count & +0.00 \\
+\texttt{uptick\_\allowbreak{}count\_\allowbreak{}percentage} & Share of trades that were upticks & +0.30 \\
+\texttt{downtick\_\allowbreak{}count\_\allowbreak{}percentage} & Share of trades that were downticks & +0.30 \\
+\texttt{unchanged\_\allowbreak{}count\_\allowbreak{}percentage} & Share of trades that were unchanged ticks & $-$0.17 \\
+\texttt{unchanged\_\allowbreak{}volume\_\allowbreak{}percentage} & Share of traded quantity that occurred on unchanged ticks & $-$0.15 \\
+\texttt{downtick\_\allowbreak{}volume\_\allowbreak{}percentage} & Share of traded quantity that occurred on downticks & +0.32 \\
+\texttt{uptick\_\allowbreak{}volume\_\allowbreak{}percentage} & Share of traded quantity that occurred on upticks & +0.31 \\
+\multicolumn{3}{l}{\textit{OHLCV}}\\
+\texttt{volume} & Total traded quantity in the interval & $-$1.00 \\
+\texttt{volume\_\allowbreak{}notional} & Total traded notional in the interval & +0.00 \\
+\end{longtable}
+\end{singlespace}
