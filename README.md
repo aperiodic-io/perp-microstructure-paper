@@ -2,9 +2,10 @@
 
 Daniel Szemerey and Mark Aron Szulyovszky (Aperiodic)
 
-Working paper, December 2026. The PDF is [`paper/main.pdf`](paper/main.pdf). An interactive version
-of the daily grid is at [aperiodic.io/research/microstructure-predictability](https://aperiodic.io/research/microstructure-predictability).
-<!-- SSRN: add the link once posted. arXiv: add the link once posted. -->
+Working paper, December 2026, on SSRN: <https://ssrn.com/abstract=7780918>. The PDF is
+[`paper/main.pdf`](paper/main.pdf). An interactive version of the daily grid is at
+[aperiodic.io/research/microstructure-predictability](https://aperiodic.io/research/microstructure-predictability).
+<!-- arXiv: add the link once posted. -->
 
 > We test 195 measures of order flow, liquidity, and positioning as predictors of crypto perpetual
 > futures returns on Binance from five minutes to twenty days, comparing each contract with its own
@@ -87,7 +88,8 @@ this repository does not include.
   author = {Szemerey, Daniel and Szulyovszky, Mark Aron},
   year   = {2026},
   type   = {Working paper},
-  institution = {Aperiodic}
+  institution = {Aperiodic},
+  url    = {https://ssrn.com/abstract=7780918}
 }
 ```
 
